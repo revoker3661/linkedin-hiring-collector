@@ -1,0 +1,46 @@
+# Environment variables (contains API keys and cookies!)
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+storage/*.db
+storage/*.sqlite
+
+# Output data (CSV, JSON)
+output/
+
+# Logs
+logs/
+
+# Temporary diagnostic scripts and output files generated during development
+diagnostic_test.py
+test_links.py
+test_dom.py
+find_endpoint.py
+find_graphql_endpoint.py
+find_ssr_data.py
+analyze_page.py
+search_apify_store.py
+test_apify_actors.py
+test_actor_schema.py
+run_harvestapi.py
+run_harvestapi_v3.py
+check_apify_runs.py
+test_pipeline.py
+check_syntax.py
+enrich_existing_db.py
+test_apify_and_selenium.py
+page_source.html
+harvestapi_result.json
+apify_result.json
+apify_test_*.json
+ssr_*.json
