@@ -65,30 +65,26 @@ def is_valid_post_url(url: str) -> bool:
     if re.search(r"/company/[^/]+/about/?$", url_clean):
         return False
 
-    # Must have a post identifier — activity URN or /posts/ with trailing ID
+    # Must have a post identifier or profile slug
     has_activity = "urn:li:activity" in url_clean or "activity-" in url_clean
-    has_post_slug = bool(re.search(r"/posts/[a-zA-Z0-9_\-]+-\d{10,}", url_clean))
+    has_post_slug = bool(re.search(r"/posts/[a-zA-Z0-9_\-]+", url_clean))
     has_feed = "/feed/update/" in url_clean
+    has_profile = "/in/" in url_clean
 
-    return has_activity or has_post_slug or has_feed
+    return has_activity or has_post_slug or has_feed or has_profile
 
 
-def has_hiring_intent(text: str) -> bool:
-    """Returns True if post looks like a genuine hiring post, not news/opinion."""
+def has_hiring_intent(text: str) -> tuple[bool, bool]:
+    """Returns (has_intent, is_news)."""
     text_lower = text.lower()
 
     # Must have at least one hiring intent signal
     has_intent = any(word in text_lower for word in HIRING_INTENT_WORDS)
-    if not has_intent:
-        return False
 
     # Must NOT be a news article masquerading as a post
     is_news = any(signal in text_lower for signal in NEWS_SIGNALS)
-    if is_news and len(text) < 800:
-        # Short news-style posts — reject
-        return False
 
-    return True
+    return has_intent, is_news
 
 
 def extract_emails(text: str) -> list[str]:
@@ -226,8 +222,9 @@ def process_post(post: dict, index: int) -> Optional[dict]:
         return None
 
     # ── Filter 3: Hiring intent check ─────────────────────────────────────────
-    if not has_hiring_intent(text):
-        logger.debug(f"SKIP (no hiring intent): {url}")
+    has_intent, is_news = has_hiring_intent(text)
+    if is_news and len(text) < 800:
+        logger.debug(f"SKIP (news article masquerading as post): {url}")
         return None
 
     # ── Filter 4: Date ────────────────────────────────────────────────────────
@@ -257,6 +254,13 @@ def process_post(post: dict, index: int) -> Optional[dict]:
     trust_score, review_needed, scam_flags = compute_trust_score(
         emails, text, is_india, age_days
     )
+    
+    # If no explicit hiring intent words were found, but it has an email and role match,
+    # we keep it but flag it for review with a lower score.
+    if not has_intent:
+        trust_score -= 20
+        review_needed = True
+        scam_flags.append("no_explicit_hiring_words")
 
     # Detect primary job role
     text_lower = text.lower()

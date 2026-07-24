@@ -15,8 +15,7 @@ __pycache__/
 storage/*.db
 storage/*.sqlite
 
-# Output data (CSV, JSON)
-output/
+
 
 # Logs
 logs/

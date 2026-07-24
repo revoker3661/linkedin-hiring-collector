@@ -31,7 +31,7 @@ OUTPUT_CSV_PATH  = OUTPUT_DIR  / "qualified_leads.csv"
 LOG_PATH         = LOGS_DIR    / "collector.log"
 
 # ── Core Filter Settings ───────────────────────────────────────────────────────
-MAX_POST_AGE_DAYS = 4          # Only accept posts ≤ 4 days old
+MAX_POST_AGE_DAYS = 7          # Only accept posts ≤ 7 days old
 INDIA_ONLY        = True       # Set False for global leads
 SAVE_FULL_POST    = True       # Save full post text in output
 

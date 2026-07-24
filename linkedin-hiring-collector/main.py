@@ -6,6 +6,7 @@ Usage:
     python main.py                   # Run all configured collectors
     python main.py --source voyager  # Voyager API only
     python main.py --source apify    # Apify cloud only
+    python main.py --source local    # Playwright local scraper (100% free)
     python main.py --dry-run         # Process but don't save to DB
 """
 
@@ -25,6 +26,10 @@ from config import (
 )
 from collectors.voyager_collector import VoyagerCollector
 from collectors.apify_collector   import ApifyCollector
+try:
+    from collectors.playwright_collector import PlaywrightCollector
+except ImportError:
+    PlaywrightCollector = None
 from processors.filter            import process_post
 from processors.dedup             import DedupDatabase
 
@@ -79,6 +84,16 @@ def run(source: str = "all", dry_run: bool = False):
         if posts:
             raw_posts.extend(posts)
             sources_used.append(f"voyager ({len(posts)} raw)")
+            
+    if source in ("all", "local"):
+        if PlaywrightCollector:
+            playwright = PlaywrightCollector()
+            posts = playwright.collect()
+            if posts:
+                raw_posts.extend(posts)
+                sources_used.append(f"local ({len(posts)} raw)")
+        else:
+            logger.error("PlaywrightCollector could not be loaded. Please run setup_playwright.py first.")
 
     if not raw_posts:
         logger.warning("No posts collected. Check your credentials in .env!")
@@ -175,7 +190,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="LinkedIn Hiring Post Collector")
     parser.add_argument(
         "--source",
-        choices=["all", "voyager", "apify"],
+        choices=["all", "voyager", "apify", "local"],
         default="all",
         help="Which collector(s) to run (default: all)",
     )
