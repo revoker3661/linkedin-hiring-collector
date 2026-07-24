@@ -20,8 +20,7 @@ from pathlib import Path
 from config import (
     setup_logging,
     SEARCH_QUERIES,
-    OUTPUT_JSON_PATH,
-    OUTPUT_CSV_PATH,
+    OUTPUT_DIR,
     SAVE_FULL_POST,
 )
 from collectors.voyager_collector import VoyagerCollector
@@ -34,11 +33,19 @@ from processors.filter            import process_post
 from processors.dedup             import DedupDatabase
 
 
-def save_outputs(leads: list[dict]):
-    """Save qualified leads to JSON and CSV."""
+def save_outputs(leads: list[dict], rejected: list[dict], suffix: str):
+    """Save qualified leads and rejected posts to JSON/CSV."""
+    json_path = OUTPUT_DIR / f"qualified_leads{suffix}.json"
+    csv_path  = OUTPUT_DIR / f"qualified_leads{suffix}.csv"
+    rejected_path = OUTPUT_DIR / f"rejected_posts{suffix}.json"
+
     # JSON
-    with open(OUTPUT_JSON_PATH, "w", encoding="utf-8") as f:
+    with open(json_path, "w", encoding="utf-8") as f:
         json.dump(leads, f, indent=2, ensure_ascii=False)
+
+    # Rejected JSON
+    with open(rejected_path, "w", encoding="utf-8") as f:
+        json.dump(rejected, f, indent=2, ensure_ascii=False)
 
     # CSV — flatten for email tool import
     if leads:
@@ -51,20 +58,21 @@ def save_outputs(leads: list[dict]):
         if SAVE_FULL_POST:
             csv_fields.append("full_post")
 
-        with open(OUTPUT_CSV_PATH, "w", newline="", encoding="utf-8") as f:
+        with open(csv_path, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=csv_fields, extrasaction="ignore")
             writer.writeheader()
             for lead in leads:
                 row = dict(lead)
                 row["scam_flags"] = "; ".join(lead.get("scam_flags", []))
                 writer.writerow(row)
+    return json_path, csv_path, rejected_path
 
 
-def run(source: str = "all", dry_run: bool = False):
-    logger = setup_logging()
+def execute_collection_run(source: str, dry_run: bool, timeframe: str, suffix: str):
+    logger = logging.getLogger("LinkedInCollector")
 
     logger.info("=" * 60)
-    logger.info("  🚀 LinkedIn Hiring Post Collector")
+    logger.info(f"  🚀 LinkedIn Hiring Post Collector - Phase: {timeframe}")
     logger.info("=" * 60)
 
     raw_posts = []
@@ -87,7 +95,7 @@ def run(source: str = "all", dry_run: bool = False):
             
     if source in ("all", "local"):
         if PlaywrightCollector:
-            playwright = PlaywrightCollector()
+            playwright = PlaywrightCollector(max_scrolls=50, timeframe=timeframe)
             posts = playwright.collect()
             if posts:
                 raw_posts.extend(posts)
@@ -96,10 +104,8 @@ def run(source: str = "all", dry_run: bool = False):
             logger.error("PlaywrightCollector could not be loaded. Please run setup_playwright.py first.")
 
     if not raw_posts:
-        logger.warning("No posts collected. Check your credentials in .env!")
-        logger.warning("  → For Voyager: add LI_AT_COOKIE + JSESSIONID to .env")
-        logger.warning("  → For Apify:   add APIFY_API_TOKEN to .env (free at apify.com)")
-        _print_summary(0, 0, 0, 0, 0, 0, sources_used)
+        logger.warning(f"No posts collected in phase {timeframe}.")
+        _print_summary(0, 0, 0, 0, 0, 0, sources_used, suffix)
         return
 
     logger.info(f"Total raw posts collected: {len(raw_posts)}")
@@ -108,6 +114,7 @@ def run(source: str = "all", dry_run: bool = False):
     # ── Process + Dedup ───────────────────────────────────────────────────────
     db = DedupDatabase()
     qualified_leads = []
+    rejected_posts = []
 
     stats = {
         "scanned": len(raw_posts),
@@ -118,14 +125,17 @@ def run(source: str = "all", dry_run: bool = False):
     }
 
     for idx, post in enumerate(raw_posts, 1):
-        lead = process_post(post, idx)
+        lead, rejection_reason = process_post(post, idx)
         if not lead:
+            post["rejection_reason"] = rejection_reason
+            rejected_posts.append(post)
             stats["filtered_out"] += 1
             continue
 
         # Dedup check per email in post
         is_dup, in_cooldown = db.is_duplicate(lead["post_url"], lead["recruiter_email"])
         if is_dup:
+            logger.info(f"  ⏭️ Duplicate Skipped: {lead['recruiter_email']} for post {lead['post_url']}")
             stats["duplicates"] += 1
             continue
         if in_cooldown:
@@ -147,11 +157,12 @@ def run(source: str = "all", dry_run: bool = False):
         )
 
     # ── Save outputs ──────────────────────────────────────────────────────────
-    if qualified_leads and not dry_run:
-        save_outputs(qualified_leads)
-        logger.info(f"Saved {len(qualified_leads)} leads to:")
-        logger.info(f"  → {OUTPUT_JSON_PATH}")
-        logger.info(f"  → {OUTPUT_CSV_PATH}")
+    if not dry_run:
+        jp, cp, rp = save_outputs(qualified_leads, rejected_posts, suffix)
+        logger.info(f"Saved {len(qualified_leads)} leads and {len(rejected_posts)} rejected posts to:")
+        logger.info(f"  → {jp}")
+        logger.info(f"  → {cp}")
+        logger.info(f"  → {rp}")
 
     _print_summary(
         stats["scanned"],
@@ -161,10 +172,21 @@ def run(source: str = "all", dry_run: bool = False):
         stats["filtered_out"],
         db.get_total_count(),
         sources_used,
+        suffix,
     )
 
 
-def _print_summary(scanned, qualified, duplicates, cooldown, filtered, total_db, sources):
+def run(source: str = "all", dry_run: bool = False):
+    setup_logging()
+    
+    # Phase 1: Last 24 Hours
+    execute_collection_run(source, dry_run, timeframe="past-24h", suffix="_24h")
+    
+    # Phase 2: Past Week (7 days)
+    execute_collection_run(source, dry_run, timeframe="past-week", suffix="_7d")
+
+
+def _print_summary(scanned, qualified, duplicates, cooldown, filtered, total_db, sources, suffix):
     logger = logging.getLogger("LinkedInCollector")
     logger.info("")
     logger.info("=" * 60)

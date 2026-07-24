@@ -24,10 +24,11 @@ class PlaywrightCollector(BaseCollector):
     It simulates human browsing on LinkedIn to avoid blocks.
     """
     
-    def __init__(self):
+    def __init__(self, max_scrolls: int = 50, timeframe: str = "past-week"):
         super().__init__(name="Playwright Local")
         self.profile_dir = Path("storage/chrome_profile").absolute()
-        self.max_scrolls = 15
+        self.max_scrolls = max_scrolls
+        self.timeframe = timeframe
         
         if sync_playwright is None:
             logger.error("Playwright is not installed. Please run: pip install playwright && playwright install chromium")
@@ -70,7 +71,7 @@ class PlaywrightCollector(BaseCollector):
                 all_posts.extend(posts)
                 
                 # Human delay between queries
-                delay = random.uniform(8, 15)
+                delay = random.uniform(1.5, 3.0)
                 logger.debug(f"Waiting {delay:.1f}s before next query...")
                 time.sleep(delay)
                 
@@ -82,12 +83,11 @@ class PlaywrightCollector(BaseCollector):
     def _search_query(self, page: Page, query: str) -> List[Dict[str, Any]]:
         # Format the LinkedIn search URL for posts, sorted by date (latest)
         from urllib.parse import quote
-        # datePosted=%22past-week%22
-        url = f"https://www.linkedin.com/search/results/content/?datePosted=%22past-week%22&keywords={quote(query)}&origin=FACETED_SEARCH&sortBy=%22date_posted%22"
+        url = f"https://www.linkedin.com/search/results/content/?datePosted=%22{self.timeframe}%22&keywords={quote(query)}&origin=FACETED_SEARCH&sortBy=%22date_posted%22"
         
         try:
             page.goto(url, wait_until="domcontentloaded", timeout=30000)
-            time.sleep(random.uniform(3, 6))
+            time.sleep(random.uniform(1.0, 2.0))
         except PlaywrightTimeout:
             logger.warning(f"Timeout loading search page for: {query}")
             return []
@@ -110,7 +110,7 @@ class PlaywrightCollector(BaseCollector):
                 try:
                     if btn.is_visible():
                         btn.click()
-                        time.sleep(0.5)
+                        time.sleep(0.1)
                 except Exception:
                     pass
             
@@ -127,12 +127,12 @@ class PlaywrightCollector(BaseCollector):
             last_count = current_count
             
             # If we've scrolled a few times with no new posts, we're at the bottom
-            if consecutive_same_count >= 3:
+            if consecutive_same_count >= 4:
                 break
                 
             # Scroll down
             page.mouse.wheel(0, 1500)
-            time.sleep(random.uniform(1.5, 3.5))
+            time.sleep(random.uniform(0.3, 0.8))
             
         logger.info(f"Found {last_count} posts on page. Extracting data...")
         

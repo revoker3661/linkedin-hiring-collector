@@ -39,16 +39,16 @@ SAVE_FULL_POST    = True       # Save full post text in output
 # These are used by BOTH the Voyager API and Apify collector.
 # Keep them natural-language (not boolean AND) for Apify; Voyager handles raw keywords.
 SEARCH_QUERIES = [
-    "Hiring AI Engineer India email",
-    "Hiring Python Developer India resume gmail",
-    "Hiring Machine Learning India gmail",
-    "Hiring GenAI LLM India send resume",
-    "Hiring Data Scientist India email apply",
-    "We are hiring AI ML engineer India",
-    "Looking for AI engineer India gmail",
-    "Urgently hiring Python developer India",
-    "Hiring NLP engineer India email",
-    "Hiring Deep Learning engineer India gmail resume",
+    '"Hiring" AND "Forward Deployed Engineer" AND "India"',
+    '"Hiring" AND "RAG Engineer" AND "India"',
+    '"Hiring" AND ("GenAI" OR "LLM") AND "resume"',
+    '"Looking for" AND "AI Engineer" AND "gmail.com"',
+    '"Hiring" AND "Machine Learning" AND "apply"',
+    '"We are hiring" AND "AI Engineer" AND "India"',
+    '"Hiring" AND "NLP Engineer" AND "India"',
+    '"Hiring" AND ("Data Scientist" OR "Machine Learning") AND "India" AND "gmail.com"',
+    '"Urgently hiring" AND "Python developer" AND "India"',
+    '"Hiring" AND ("Agentic AI" OR "AI Agents") AND "India"',
 ]
 
 # ── Role Keywords (post must match at least one) ───────────────────────────────
@@ -57,6 +57,7 @@ ROLE_KEYWORDS = [
     "data scientist", "python developer", "python engineer", "genai", "llm",
     "large language model", "nlp", "deep learning", "data engineer",
     "forward deployed", "gen ai", "generative ai", "mlops",
+    "rag engineer", "agentic ai", "ai agent", "prompt engineer",
 ]
 
 # ── India Geo Keywords ─────────────────────────────────────────────────────────

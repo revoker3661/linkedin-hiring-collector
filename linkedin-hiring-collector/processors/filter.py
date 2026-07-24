@@ -8,7 +8,7 @@ Takes raw posts from any collector and returns structured, qualified leads.
 import re
 import logging
 from datetime import datetime, timezone
-from typing import Optional
+from typing import Optional, Tuple
 
 from config import (
     MAX_POST_AGE_DAYS,
@@ -94,6 +94,10 @@ def extract_emails(text: str) -> list[str]:
     seen = set()
     for email in found:
         email = email.lower().strip().rstrip(".,;:()")
+        
+        # Clean trailing text attached to TLD (e.g. .comsubject -> .com)
+        email = re.sub(r'\.(com|in|net|org|co|io|ai|us|uk|edu|gov|co\.in|info|biz)([a-z]{2,})$', r'.\1', email)
+        
         if email in BLOCKED_EMAILS:
             continue
         # Skip image/file extensions
@@ -197,10 +201,10 @@ def compute_trust_score(
     return max(0, min(100, score)), review_needed, flags
 
 
-def process_post(post: dict, index: int) -> Optional[dict]:
+def process_post(post: dict, index: int) -> Tuple[Optional[dict], Optional[str]]:
     """
     Full processing pipeline for a single raw post.
-    Returns a qualified lead dict, or None if filtered out.
+    Returns (qualified_lead_dict, None) or (None, rejection_reason).
     """
     text = post.get("full_post") or post.get("text", "")
     url  = (post.get("post_url") or "").split("?")[0].strip()
@@ -208,7 +212,7 @@ def process_post(post: dict, index: int) -> Optional[dict]:
     # ── Filter 1: Valid post URL (not a company channel page) ─────────────────
     if not is_valid_post_url(url):
         logger.debug(f"SKIP (invalid post URL): {url}")
-        return None
+        return None, "invalid post URL"
 
     age_days    = post.get("age_days", -1)
     posted_date = post.get("posted_date", "unknown")
@@ -219,36 +223,36 @@ def process_post(post: dict, index: int) -> Optional[dict]:
     # ── Filter 2: Minimum post length ─────────────────────────────────────────
     if len(text) < 80:
         logger.debug(f"SKIP (too short, {len(text)} chars): {url}")
-        return None
+        return None, "too short"
 
     # ── Filter 3: Hiring intent check ─────────────────────────────────────────
     has_intent, is_news = has_hiring_intent(text)
     if is_news and len(text) < 800:
         logger.debug(f"SKIP (news article masquerading as post): {url}")
-        return None
+        return None, "news article"
 
     # ── Filter 4: Date ────────────────────────────────────────────────────────
     is_fresh, age_days = check_date_filter(age_days, posted_date)
     if not is_fresh:
         logger.debug(f"SKIP (too old, {age_days}d): {url}")
-        return None
+        return None, f"too old ({age_days}d)"
 
     # ── Filter 5: Role match ──────────────────────────────────────────────────
     if not check_role_match(text):
         logger.debug(f"SKIP (no role match): {url}")
-        return None
+        return None, "no role match"
 
     # ── Filter 6: Extract emails ──────────────────────────────────────────────
     emails = extract_emails(text)
     if not emails:
         logger.debug(f"SKIP (no email found): {url}")
-        return None
+        return None, "no email found"
 
     # ── Filter 7: India geo ───────────────────────────────────────────────────
     is_india = check_india_match(text, author_name)
     if INDIA_ONLY and not is_india:
         logger.debug(f"SKIP (not India): {url}")
-        return None
+        return None, "not India"
 
     # ── Scoring ───────────────────────────────────────────────────────────────
     trust_score, review_needed, scam_flags = compute_trust_score(
@@ -301,4 +305,4 @@ def process_post(post: dict, index: int) -> Optional[dict]:
         "scam_flags":         scam_flags,
         "source":             source,
         "collected_at":       datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-    }
+    }, None
