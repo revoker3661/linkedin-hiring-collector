@@ -39,16 +39,17 @@ SAVE_FULL_POST    = True       # Save full post text in output
 # These are used by BOTH the Voyager API and Apify collector.
 # Keep them natural-language (not boolean AND) for Apify; Voyager handles raw keywords.
 SEARCH_QUERIES = [
-    '"Hiring" AND "Forward Deployed Engineer" AND "India"',
-    '"Hiring" AND "RAG Engineer" AND "India"',
-    '"Hiring" AND ("GenAI" OR "LLM") AND "resume"',
-    '"Looking for" AND "AI Engineer" AND "gmail.com"',
-    '"Hiring" AND "Machine Learning" AND "apply"',
-    '"We are hiring" AND "AI Engineer" AND "India"',
-    '"Hiring" AND "NLP Engineer" AND "India"',
-    '"Hiring" AND ("Data Scientist" OR "Machine Learning") AND "India" AND "gmail.com"',
-    '"Urgently hiring" AND "Python developer" AND "India"',
-    '"Hiring" AND ("Agentic AI" OR "AI Agents") AND "India"',
+    '"Hiring" AND "AI Engineer" AND "gmail.com"',
+    '"Hiring" AND "Python" AND "gmail.com"',
+    '"Hiring" AND "NLP" AND "gmail.com"',
+    '"Hiring" AND "Machine Learning" AND "gmail.com"',
+    '"Hiring" AND "Agentic AI" AND "gmail.com"',
+    '"Hiring" AND "Gen AI" AND "gmail.com"',
+    '"Hiring" AND "LLM" AND "gmail.com"',
+    '"Hiring" AND "Data Scientist" AND "gmail.com"',
+    '"Hiring" AND "Data Engineer" AND "gmail.com"',
+    '"Hiring" AND "RAG Engineer" AND "gmail.com"',
+    '"Hiring" AND "Deep Learning" AND "gmail.com"',
 ]
 
 # ── Role Keywords (post must match at least one) ───────────────────────────────

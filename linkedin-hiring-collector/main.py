@@ -95,7 +95,7 @@ def execute_collection_run(source: str, dry_run: bool, timeframe: str, suffix: s
             
     if source in ("all", "local"):
         if PlaywrightCollector:
-            playwright = PlaywrightCollector(max_scrolls=50, timeframe=timeframe)
+            playwright = PlaywrightCollector(max_scrolls=750, timeframe=timeframe)
             posts = playwright.collect()
             if posts:
                 raw_posts.extend(posts)

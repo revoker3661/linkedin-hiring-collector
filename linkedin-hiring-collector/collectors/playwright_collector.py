@@ -99,40 +99,67 @@ class PlaywrightCollector(BaseCollector):
             
         posts_data = []
         
-        # Scroll down to load posts
+        # Initial wait for page to fully load content
+        time.sleep(2.5)
+        
+        # Scroll down to load posts — CORRECT ORDER: scroll first, then count
         last_count = 0
         consecutive_same_count = 0
         
         for scroll in range(self.max_scrolls):
-            # Click any "see more" buttons to expand full post text
+            # Step 1: Scroll down using human-like micro-scrolls FIRST
+            for _ in range(5):
+                page.mouse.wheel(0, 400)
+                time.sleep(0.12)
+            
+            # Step 2: Wait for LinkedIn to load newly triggered posts
+            time.sleep(random.uniform(0.8, 1.5))
+            
+            # Step 3: Click any "see more" buttons to expand full post text
             see_more_buttons = page.locator("button.see-more-text").all()
             for btn in see_more_buttons:
                 try:
                     if btn.is_visible():
                         btn.click()
-                        time.sleep(0.1)
+                        time.sleep(0.05)
                 except Exception:
                     pass
             
-            # Find all post containers loaded so far
-            # Search results use div[role="listitem"]
-            post_locators = page.locator("div[role='listitem']").all()
-            current_count = len(post_locators)
+            # Step 4: Count posts NOW (after scrolling + waiting)
+            current_count = page.locator("div[role='listitem']").count()
+            logger.info(f"  Scroll {scroll+1}: {current_count} posts loaded so far...")
             
+            # Step 5: Check if we hit the target
+            if current_count >= 150:
+                logger.info(f"  ✅ Target of 150 posts reached ({current_count}). Moving on.")
+                last_count = current_count
+                break
+            
+            # Step 6: Detect if count is stuck
             if current_count == last_count:
                 consecutive_same_count += 1
+                logger.info(f"  ⚠️ Count stuck at {current_count} (streak: {consecutive_same_count})")
+                
+                # Bounce recovery every 3 stuck scrolls to re-trigger lazy loading
+                if consecutive_same_count % 3 == 0:
+                    logger.info("  🔁 Bounce recovery triggered...")
+                    page.mouse.wheel(0, -800)
+                    time.sleep(0.6)
+                    page.mouse.wheel(0, 1200)
+                    time.sleep(2.0)
+                    current_count = page.locator("div[role='listitem']").count()
+                    logger.info(f"  After bounce: {current_count} posts")
+                    
+                # Hard stop if stuck for too long
+                if consecutive_same_count >= 12:
+                    logger.info(f"  🛑 Exhausted all posts at {current_count}. Moving on.")
+                    last_count = current_count
+                    break
             else:
+                # New posts loaded — reset streak
                 consecutive_same_count = 0
                 
             last_count = current_count
-            
-            # If we've scrolled a few times with no new posts, we're at the bottom
-            if consecutive_same_count >= 4:
-                break
-                
-            # Scroll down
-            page.mouse.wheel(0, 1500)
-            time.sleep(random.uniform(0.3, 0.8))
             
         logger.info(f"Found {last_count} posts on page. Extracting data...")
         
