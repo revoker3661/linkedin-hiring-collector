@@ -1,16 +1,16 @@
 [
   {
-    "id": 3,
-    "recruiter_email": "quantrecruitershivani@gmail.com",
+    "id": 4,
+    "recruiter_email": "sankhyanarecruiter09@gmail.com",
     "all_emails": [
-      "quantrecruitershivani@gmail.com"
+      "sankhyanarecruiter09@gmail.com"
     ],
-    "recruiter_name": "Shivani Yadav",
-    "recruiter_role": "Co-Founder at Quant Recruiters -  We’ve Partnered with a Leading MNC!  Now Hiring IT Professionals Across Multiple Roles",
-    "job_role": "GenAI Engineer",
-    "post_url": "https://www.linkedin.com/in/shivani-yadav-a2646a363/",
-    "full_post": "#UrgentHiring Quant Recruiters#Hiring: Principal AI/ML Engineer (Voice Bot, Agentic AI)Location: Gurugram, HaryanaExperience: 6 - 12 YearsWork Mode: Work from Office (5 Days)Notice Period: Immediate Joiners / Max 15 Days preferredBudget: 16 - 27 LPAMandatory Requirements6+ years of overall experience with at least 3+ years of hands-on experience in AI/ML and production-grade AI pipelinesStrong hands-on experience in Agentic AI and Voice Bot / Voice AI development (Mandatory)Experience building and deploying LLM-based applications, RAG pipelines, and AI agentsStrong experience with Whisper, LangChain, HuggingFace, GPT, or similar AI frameworksStrong proficiency in Python, FastAPI, SQL, PostgreSQL, and REST APIsHands-on experience with NLP, STT, TTS, summarization, sentiment analysis, and emotion detection/taggingExperience with Docker, Kubernetes/K3s, CI/CD, Redis, and Kafka/RabbitMQExperience building scalable inference pipelines and optimizing AI models for high-concurrency environmentsExperience integrating AI solutions with platforms such as Dialer, CRM, IVR, or Contact Center ecosystemsStrong understanding of real-time data pipelines and scalable data architecturesExperience with multilingual/vernacular AI models such as Hindi, Tamil, Bengali, or other Indian languages is a strong plusStrong ownership mindset and ability to work in a fast-paced environmentCandidates should be comfortable attending F2F technical interviews in GurugramPreferred SkillsExperience with Rasa, Coqui TTS, WebRTC, or OpenWAExperience in SaaS, Contact Center, Dialer, CRM, or Voice AI productsExperience with Speech Emotion Recognition or Agent Coaching modelsExperience mentoring junior AI/ML or Data EngineersShare profiles at: quantrecruitershivani@gmail.com#Hiring #AIEngineer #MLEngineer #PrincipalAIEngineer #AgenticAI #VoiceAI #VoiceBot #GenerativeAI #GenAI #LLM #RAG #LangChain #Whisper #HuggingFace #Python #FastAPI #Kubernetes #Docker #Kafka #Redis #NLP #GurgaonJobs #TechJobs… more",
-    "post_snippet": "#UrgentHiring Quant Recruiters#Hiring: Principal AI/ML Engineer (Voice Bot, Agentic AI)Location: Gurugram, HaryanaExperience: 6 - 12 YearsWork Mode: Work from Office (5 Days)Notice Period: Immediate Joiners / Max 15 Days preferredBudget: 16 - 27 LPAMandatory Requirements6+ years of overall experienc...",
+    "recruiter_name": "Avudaiyammal kuppuswami",
+    "recruiter_role": "HR Recruiter at Sankhayana | Talent Acquisition | Hiring for IT & Engineering Roles",
+    "job_role": "LLM Engineer",
+    "post_url": "https://www.linkedin.com/in/avudaiyammal-kuppu1111/",
+    "full_post": "Exciting Career Opportunity: Generative AI Engineer (Bengaluru)We are actively looking for a skilled Generative AI Engineer to join a dynamic team in Bengaluru. If you have a strong background in building production-ready AI systems, scalable microservices, and multi-agent architectures, this role offers an opportunity to drive enterprise-grade digital transformations. Key ResponsibilitiesLLM & Agentic Architecture: Design and deploy advanced AI-powered chatbots, enterprise knowledge assistants, and semantic search solutions using cutting-edge models like GPT-4 and Azure OpenAI. Multi-Agent Systems: Implement complex multi-agent workflows and automated pipelines using frameworks such as LangChain, AutoGen, and CrewAI. RAG & Vector Databases: Build robust Retrieval-Augmented Generation (RAG) pipelines integrated with vector databases including FAISS and ChromaDB to ensure low-latency, high-accuracy context retrieval. Scalable Backend Engineering: Develop and maintain high-performance REST APIs and microservices using Python and FastAPI, containerized via Docker and deployed on cloud platforms like Azure and AWS. Required Qualifications & Tech StackExperience: 8+ years of overall IT experience, with dedicated hands-on expertise in Generative AI, Large Language Models, and vector search implementations. Programming & Frameworks: Python, FastAPI, LangChain, AutoGen, CrewAI, and Hugging Face Transformers. Cloud & MLOps: Microsoft Azure, AWS, Docker, and Git. Domain Exposure: Experience building solutions across Banking, HR, Workforce Management, and Enterprise Knowledge Management domains. How to ApplyIf you match these qualifications and are ready to take the next step in your career, please drop your resume directly at sankhyanarecruiter09@gmail.com.#GenerativeAI #AIJobs #Python #LangChain #RAG #AIAgents #AzureOpenAI #TechHiring #BengaluruJobs #Hiring #MachineLearning #SoftwareEngineering… more",
+    "post_snippet": "Exciting Career Opportunity: Generative AI Engineer (Bengaluru)We are actively looking for a skilled Generative AI Engineer to join a dynamic team in Bengaluru. If you have a strong background in building production-ready AI systems, scalable microservices, and multi-agent architectures, this role o...",
     "is_india": true,
     "post_age_days": 0,
     "posted_date": "recent",
@@ -21,21 +21,21 @@
       "personal_email_only"
     ],
     "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
+    "collected_at": "2026-07-25 20:26:36",
     "in_cooldown": false
   },
   {
-    "id": 36,
-    "recruiter_email": "cvhrmeenugoyalhelpmate@gmail.com",
+    "id": 6,
+    "recruiter_email": "prathibha.d@gmail.com",
     "all_emails": [
-      "cvhrmeenugoyalhelpmate@gmail.com"
+      "prathibha.d@gmail.com"
     ],
-    "recruiter_name": "Meenu Goyal",
-    "recruiter_role": "HR Management",
-    "job_role": "LLM Engineer",
-    "post_url": "https://www.linkedin.com/in/meenu-goyal6267219/",
-    "full_post": "We're Hiring Sr. Backend Engineer (Node.js, AI-Native)📍 Location: Bengaluru (Work From Office)💼 Experience: 6–8 Years💰 Salary: ₹30–50 LPA📅 Working Days: 6 Days/WeekMandatory Skills✅ Node.js (6+ Yrs)✅ Backend Architecture✅ B2C Product Scale✅ AI-Native Workflow✅ LLM & Agentic AI✅ API Development✅ Microservices✅ SQL / NoSQL✅ Data Modeling✅ Query Optimization✅ Caching & Queueing✅ System Design✅ Scalability & Reliability✅ DSA & Clean Code✅ Third-Party Integrations✅ Greenfield Development✅ Startup Experience✅ Stable Career History✅ AI Product Development✅ WFO (6 Days)Preferred🔸Tier-1 Engineering College🔸Founding Engineer / Early Startup Experience🔸FinTech BackgroundImportant Notes🔸Python-only profiles are not eligible.🔸Candidates currently working at Stable Money are not eligible.🔸Must be comfortable working in a fast-paced, early-stage startup environment.share updated CVhrmeenugoyalhelpmate@gmail.com… more",
-    "post_snippet": "We're Hiring Sr. Backend Engineer (Node.js, AI-Native)📍 Location: Bengaluru (Work From Office)💼 Experience: 6–8 Years💰 Salary: ₹30–50 LPA📅 Working Days: 6 Days/WeekMandatory Skills✅ Node.js (6+ Yrs)✅ Backend Architecture✅ B2C Product Scale✅ AI-Native Workflow✅ LLM & Agentic AI✅ API Development✅ Micr...",
+    "recruiter_name": "prathibha Duddeda",
+    "recruiter_role": "IT Recruiter | Passionate About IT Talent Hiring |",
+    "job_role": "GenAI Engineer",
+    "post_url": "https://www.linkedin.com/in/prathibha-duddeda123/",
+    "full_post": "🚀 We're Hiring: AI Engineer | HyderabadAre you passionate about building real-world AI products instead of just experimenting with models? We're looking for a hands-on AI Engineer to develop AI-powered applications, copilots, chatbots, and intelligent automation solutions.Experience: 4+ YearsLocation: HyderabadRole: Mid to Senior LevelRequired Skills✅ Python & API Development✅ Large Language Models (LLMs)✅ Prompt Engineering✅ RAG (Retrieval-Augmented Generation)✅ AI Agents / Agentic AI✅ OpenAI / Anthropic / Claude Code✅ Azure or AWS Cloud✅ Docker, REST APIs, Git, CI/CDNice to Have✔ Experience building AI Copilots or internal AI tools✔ Vector Databases✔ Workflow Automation✔ Strong problem-solving and builder mindsetIf you have experience designing and deploying production-ready GenAI applications, AI agents, and intelligent workflows, we'd love to hear from you!📩 Share your updated resume at [prathibha.d@gmail.com] or DM me directly.#Hiring #AIEngineer #GenerativeAI #GenAI #LLM #RAG #PromptEngineering #AIAgents #Python #OpenAI #Claude #Azure #AWS #Docker #RESTAPI #MachineLearning #HyderabadJobs #TechHiring… more",
+    "post_snippet": "🚀 We're Hiring: AI Engineer | HyderabadAre you passionate about building real-world AI products instead of just experimenting with models? We're looking for a hands-on AI Engineer to develop AI-powered applications, copilots, chatbots, and intelligent automation solutions.Experience: 4+ YearsLocatio...",
     "is_india": true,
     "post_age_days": 0,
     "posted_date": "recent",
@@ -46,96 +46,296 @@
       "personal_email_only"
     ],
     "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 9,
+    "recruiter_email": "prachi.transcendencee@gmail.com",
+    "all_emails": [
+      "prachi.transcendencee@gmail.com"
+    ],
+    "recruiter_name": "Prachii Singh",
+    "recruiter_role": "Human Resource Consultant | BPO & Lateral Hiring Specialist",
+    "job_role": "LLM Engineer",
+    "post_url": "https://www.linkedin.com/in/prachii-singh-ab651b277/",
+    "full_post": "🚀 We're Hiring | AI Governance Engineer | BengaluruAre you passionate about building secure, scalable, and responsible AI solutions? We're looking for an AI Governance Engineerto join a cutting-edge team driving the future of enterprise AI.🔹 Location:Bengaluru🔹 Experience:6-10 Years🔹 Employment Type:Full-Time### What You'll Do:✅ Build and manage AI governance platforms and enterprise AI inventory✅ Develop and evaluate Agentic AI systems and LLM-based applications✅ Design AI risk controls, governance workflows, and monitoring solutions✅ Conduct adversarial testing and model risk assessments✅ Collaborate with Architecture, Cybersecurity, and Engineering teams to embed AI governance into development pipelines### What We're Looking For:✔ Strong Python programming skills✔ Experience with AWS Bedrock, Azure OpenAI, or similar AI platforms✔ Hands-on experience with LLMs, multi-agent systems, and AI evaluation✔ Knowledge of AI security, governance, and risk management frameworks (NIST AI RMF, ISO 42001, EU AI Act is a plus)If you're excited about shaping the future of Responsible AI and building enterprise-scale AI solutions, we'd love to hear from you!📩 Send your resume to [prachi.transcendencee@gmail.com]#Hiring #AIGovernance #ArtificialIntelligence #LLM #GenerativeAI #AgenticAI #Python #AWS #AzureOpenAI #ResponsibleAI #MachineLearning #BengaluruJobs #TechHiring… more",
+    "post_snippet": "🚀 We're Hiring | AI Governance Engineer | BengaluruAre you passionate about building secure, scalable, and responsible AI solutions? We're looking for an AI Governance Engineerto join a cutting-edge team driving the future of enterprise AI.🔹 Location:Bengaluru🔹 Experience:6-10 Years🔹 Employment Type...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 10,
+    "recruiter_email": "rxtalentmanagement@gmail.com",
+    "all_emails": [
+      "rxtalentmanagement@gmail.com"
+    ],
+    "recruiter_name": "Deepak Chaudhari Rx Talent Management LLP",
+    "recruiter_role": "India’s Most Trusted Healthcare Recruitment Consultant and Healthcare Job Portal",
+    "job_role": "AI Engineer",
+    "post_url": "https://www.linkedin.com/in/deepak-chaudhari-rx-talent-management-llp-a1004a332/",
+    "full_post": "URGENTLY HIRING! – ‘Clinical Application Specialist (Neurology AI)-Pre Sales’ at NCR, Mumbai, Bengaluru & Kolkata. One of our reputed clients, AI-enabled neurology platform providing unparalleled medical services for neurodiagnostic & care, is urgently looking for – ‘Clinical Application Specialist (Neurology AI) - Pre Sales’No. of Positions – 1 each at NCR, Mumbai, Bengaluru & Kolkata.Qualification – Bachelor's degree in biomedical engineering, Medical Imaging Technology, Nursing, Neuro-electrophysiology, Allied Health Sciences, or a related disciplineExperience – 2–5 years of experience as a Clinical Application Specialist, Product Specialist, or Clinical Support professional in medical devices, healthcare software, neurology, neuro diagnostics, or radiology.Salary – 6.00 LPA to 8.00 LPA + Sales Incentives and Travel expenses. Annual Bonus and ESOPs after one year.Job Responsibilities - Deploy and configure AI-based neurodiagnostic and rehabilitation solutions at hospitals and diagnostic centres. Integrate applications with hospital workflows, including PACS, DICOM, HIS, and EMR/EHR systems. Conduct product demonstrations, user on-boarding, and hands-on training for clinicians and healthcare professionals. Provide on-site and remote application support, troubleshooting, and technical guidance. Build strong relationships with hospital stakeholders to drive product adoption and customer satisfaction. Capture clinical feedback and collaborate with Product and AI Engineering teams to enhance platform capabilities.Key Skill - Working knowledge of DICOM, PACS, HIS, EMR/EHR, healthcare SaaS, and basic hospital networking. Excellent communication, presentation, and stakeholder management skills.Work Type - Full Time, Permanent, Preference - Immediate joining If interested, share your resume on rxtalentmanagement@gmail.com or WA / Call on 9604213211.#clinical #clinicalapplication ##neurology… more",
+    "post_snippet": "URGENTLY HIRING! – ‘Clinical Application Specialist (Neurology AI)-Pre Sales’ at NCR, Mumbai, Bengaluru & Kolkata. One of our reputed clients, AI-enabled neurology platform providing unparalleled medical services for neurodiagnostic & care, is urgently looking for – ‘Clinical Application Specialist ...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 15,
+    "recruiter_email": "arti.d.recruiter@gmail.com",
+    "all_emails": [
+      "arti.d.recruiter@gmail.com"
+    ],
+    "recruiter_name": "Sapna D",
+    "recruiter_role": "recruiter",
+    "job_role": "Python Developer",
+    "post_url": "https://www.linkedin.com/in/sapna-d-915877315/",
+    "full_post": "💻 Multiple IT Positions Open – Pan IndiaTop MNCs are hiring talented professionals for exciting IT roles.Open Roles:Software Engineer | Java Developer | Python Developer | Web Developer | Full Stack Developer | Frontend Developer | Backend Developer | QA Tester | DevOps Engineer | Cloud Engineer | Technical Support✨ Freshers & Experienced Candidates Can Apply🏠 Work From Home | Hybrid | Office💰 Freshers: ₹40,000–₹60,000/month📈 Experienced professionals will receive a competitive salary hike.Apply for Referral: https://rb.gy/gwptlzOnce done Send your resume to: arti.d.recruiter@gmail.comStay active on your email—shortlisted candidates will be contacted soon.… more",
+    "post_snippet": "💻 Multiple IT Positions Open – Pan IndiaTop MNCs are hiring talented professionals for exciting IT roles.Open Roles:Software Engineer | Java Developer | Python Developer | Web Developer | Full Stack Developer | Frontend Developer | Backend Developer | QA Tester | DevOps Engineer | Cloud Engineer | T...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": true
+  },
+  {
+    "id": 17,
+    "recruiter_email": "dakshvasudev.epochfolio@gmail.com",
+    "all_emails": [
+      "dakshvasudev.epochfolio@gmail.com"
+    ],
+    "recruiter_name": "Daksh Vasudev",
+    "recruiter_role": "Talent Acquisition Executive | HR Recruitment | Talent Sourcing | Candidate Screening | Freelancer | SEO | SMM | MBA Aspirant",
+    "job_role": "Data Engineer",
+    "post_url": "https://www.linkedin.com/in/daksh-vasudev-b5700a241/",
+    "full_post": "🚀 Senior Data Engineers | Microsoft Fabric | Azure Data | We're Hiring!Are you passionate about building modern data platforms and working with Microsoft Fabric?We're looking for an experienced Senior Data Engineer to join a high-impact enterprise data transformation project.📍 Location: Chennai | Pune | Bengaluru | Hyderabad (Work From Office)💼 Experience: 7+ Years🕑 Shift: UK Shift (2:00 PM – 11:00 PM)💰 CTC: Up to ₹15 LPA💻 Tech Stack🔹 Microsoft Fabric & Fabric Lakehouse🔹 Azure Synapse Analytics🔹 Azure Data Factory (ADF)🔹 Fivetran🔹 SQL & Python🔹 ETL / ELT🔹 CDC & Incremental Loads🔹 Medallion Architecture🔹 Data Modeling & Large-Scale Data Pipelines🎯 We're looking for professionals who have:✔️ Strong hands-on experience with Microsoft Fabric or Azure Data technologies✔️ Experience building scalable, enterprise-grade data pipelines✔️ Expertise in SQL, Python, ETL/ELT, and modern Lakehouse architecture✔️ A passion for solving complex data engineering challenges📩 Interested?Send your updated resume to dakshvasudev.epochfolio@gmail.com or connect with me on LinkedIn.🤝 Referrals are welcome! If you know someone who fits this opportunity, tag them in the comments or share this post with your network.Let's connect with the best Data Engineering talent! 🚀#MicrosoftFabric #FabricLakehouse #DataEngineering #SeniorDataEngineer #AzureDataEngineering #AzureSynapse #AzureDataFactory #Fivetran #LakehouseArchitecture #DataPipelines #DataModeling #ETL #ELT #SQL #Python #BigDataEngineering #AnalyticsEngineering #DataPlatform #MicrosoftData #AzureCommunity #DataEngineerJobs #TechHiring… more",
+    "post_snippet": "🚀 Senior Data Engineers | Microsoft Fabric | Azure Data | We're Hiring!Are you passionate about building modern data platforms and working with Microsoft Fabric?We're looking for an experienced Senior Data Engineer to join a high-impact enterprise data transformation project.📍 Location: Chennai | Pu...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 21,
+    "recruiter_email": "hr.prasadm727@gmail.com",
+    "all_emails": [
+      "hr.prasadm727@gmail.com"
+    ],
+    "recruiter_name": "Prasad Mhaismale",
+    "recruiter_role": "Talent Acquisition Specialist | Business Development Executive | Client Relationship Management | Stakeholder Management | Helping companies hire the right talent with tailored staffing solutions",
+    "job_role": "GenAI Engineer",
+    "post_url": "https://www.linkedin.com/in/prasad-mhaismale-09b89b349/",
+    "full_post": "🚀 We are hiring! Are you a developer who loves blending AI with Full Stack development?We are looking for a Software Engineer (AI/ML & Full Stack) to take ownership of building next-gen recommendation engines, smart search features, and scalable web applications.📍 Location: Pune (Hybrid)💼 Experience: 2 - 4 Years🛠️ What you'll work with:• Python & FastAPI• ReactJS, Redux & RTK Query• GenAI, LLMs, RAG & NLP• PostgreSQL & MongoDBIf you have experience building real-time REST APIs and love working with open-source AI models (like Hugging Face), we want to talk to you!📩 How to apply: Drop your CV at [hr.prasadm727@gmail.com] or send me a DM!#Hiring #PuneJobs #HybridJobs #SoftwareEngineer #AI #MachineLearning #GenAI #Python #FastAPI #ReactJS #LLM #TechCareers #PuneTech… more",
+    "post_snippet": "🚀 We are hiring! Are you a developer who loves blending AI with Full Stack development?We are looking for a Software Engineer (AI/ML & Full Stack) to take ownership of building next-gen recommendation engines, smart search features, and scalable web applications.📍 Location: Pune (Hybrid)💼 Experience...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 22,
+    "recruiter_email": "hrdcrutzleela@gmail.com",
+    "all_emails": [
+      "hrdcrutzleela@gmail.com"
+    ],
+    "recruiter_name": "Shweta Vaidya",
+    "recruiter_role": "Talent Acquisition Executive",
+    "job_role": "LLM Engineer",
+    "post_url": "https://www.linkedin.com/in/shweta-vaidya-15a392118/",
+    "full_post": "🚀 Hiring: Python AI Developer (4-6 Years Experience)We're looking for a Python AI Developer with 4-6 years of hands-on experience in building AI-powered applications.Experience: 4–6 YearsJob Location- Chennai(WFO)Qualification: BE/B.Tech (Computer Science, IT, Electronics, or related field)Required Skills:✅ Python Development✅ AI/ML, NLP & Generative AI✅ Agentic AI & LLMs✅ AI Coding Assistants (GitHub Copilot, Claude Code, Cursor, Windsurf, etc.)✅ REST APIs & Git✅ AWS/Azure/GCP (Preferred)✅ RAG, Vector Databases, Prompt Engineering, MCP (Preferred)✅ AI Agent Orchestration FrameworksIf you're passionate about building intelligent applications and working with the latest AI technologies, we'd love to hear from you!📩 Share your resume: hrdcrutzleela@gmail.com📞 Contact: 9518389379#Hiring #PythonDeveloper #AIDeveloper #GenerativeAI #MachineLearning #NLP #LLM #AgenticAI #PromptEngineering #RAG #PythonJobs #TechJobs #SoftwareEngineer #HiringNow #Chennai #Bangalore #Hyderabad #ImmediateJoiners… more",
+    "post_snippet": "🚀 Hiring: Python AI Developer (4-6 Years Experience)We're looking for a Python AI Developer with 4-6 years of hands-on experience in building AI-powered applications.Experience: 4–6 YearsJob Location- Chennai(WFO)Qualification: BE/B.Tech (Computer Science, IT, Electronics, or related field)Required ...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 23,
+    "recruiter_email": "sumitraj.pandey.works@gmail.com",
+    "all_emails": [
+      "sumitraj.pandey.works@gmail.com"
+    ],
+    "recruiter_name": "Sumit Raj Pandey",
+    "recruiter_role": "Founder @ ARJITYA SOLUTIONS | AI/ML Data, Transcription, Localisation & EdTech Solutions| Global Vendor",
+    "job_role": "NLP Engineer",
+    "post_url": "https://www.linkedin.com/in/sumit-raj-pandey-a3692b269/",
+    "full_post": "🚀 HIRING: Multilingual Audio Transcription, Annotation & Recording Vendors/FreelancersWe are looking for Vendors, Freelancers, Linguists, Native Speakers, and Audio Contributors for a large-scale multilingual Conversational Audio Transcription, Annotation & Recording Project.🌍 Languages Required:🇹🇭 Thai | 🇻🇳 Vietnamese | 🇮🇩 Indonesian | 🇲🇾 Malay | 🇸🇦 Arabic🇮🇳 Low-Resource Indian Languages:Bodo | Dogri | Kashmiri | Manipuri | Maithili📌 MODEL 1 – Client-Provided AudioThe client provides the conversational audio.Scope of Work:• Orthographic Transcription• Timestamping• Speaker Labelling / Diarization• Annotation on Client Platform🎙️ MODEL 2 – Recording + AnnotationThe supplier/contributor provides natural two-speaker, dual-channel stereo WAV recordings.Scope of Work:• Natural conversation recording (2–5 minutes)• Orthographic Transcription• Timestamping• Speaker Labeling / Diarization• Annotation on Client Platform📊 Expected Volume:1,000+ audio hours per language after successful pilot.🤝 We Are Looking For:✅ Language Service Providers / Vendors✅ Freelance Linguists & Transcribers✅ Native Speakers✅ Audio Recording Contributors✅ Experienced Annotation Teams✅ Agencies with Existing Contributor Networks📩 Interested? Send your Resume / Vendor Profile: sumitraj.pandey.works@gmail.comPlease mention your supported language(s), relevant experience, team/contributor capacity, and availability.#Hiring #FreelanceJobs #LinguistJobs #TranscriptionJobs #AudioAnnotation #DataAnnotation #SpeechData #VoiceData #AudioRecording #AITrainingData #AIData #LanguageJobs #LocalizationJobs #TranslationJobs #RemoteJobs #WorkFromHome #Freelancer #Linguist #NativeSpeakers #LanguageExperts #Thai #ThaiLanguage #Vietnamese #VietnameseLanguage #Indonesian #IndonesianLanguage #Malay #MalayLanguage #Arabic #ArabicLanguage #Bodo #Dogri #Kashmiri #Manipuri #Maithili #IndianLanguages #LowResourceLanguages #Multilingual #LanguageData #SpeechRecognition #Hiring #NowHiring #JobOpening #JobOpportunity #FreelanceJobs #RemoteJobs #WorkFromHome #Freelancer #TalentAcquisition #Recruitment #ArtificialIntelligence #AI #GenerativeAI #MachineLearning #AIData #DataAnnotation #DataCollection #AITraining #TrainingData #SpeechData #VoiceData #AudioData #NLP #NaturalLanguageProcessing #AIJobs #Linguist #Linguistics #LanguageJobs #LanguageExperts #Localization #Translation #Transcription #TranscriptionJobs #LanguageData #Multilingual #NativeSpeakers #LanguageTechnology #Thai #ThaiLanguage #Vietnamese #VietnameseLanguage #Indonesian #IndonesianLanguage #Malay #MalayLanguage #Arabic #ArabicLanguage… more",
+    "post_snippet": "🚀 HIRING: Multilingual Audio Transcription, Annotation & Recording Vendors/FreelancersWe are looking for Vendors, Freelancers, Linguists, Native Speakers, and Audio Contributors for a large-scale multilingual Conversational Audio Transcription, Annotation & Recording Project.🌍 Languages Required:🇹🇭 ...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 26,
+    "recruiter_email": "esther.mendu23@gmail.com",
+    "all_emails": [
+      "esther.mendu23@gmail.com"
+    ],
+    "recruiter_name": "Esther Mendu",
+    "recruiter_role": "HR & Client Relationship Manager | Zoho People | Employee Engagement | Recruitment & HR Operations",
+    "job_role": "MLOps Engineer",
+    "post_url": "https://www.linkedin.com/in/esther-mendu-255b53186/",
+    "full_post": "🚨 We’re Hiring – ML & Data Engineer!📍 Hyderabad | Work From Office – 5 Days/Week💼 Experience: 2–5 YearsLooking for candidates with strong experience in Azure, Data Engineering, Machine Learning & MLOps.📩 Interested candidates can DM me or share their updated resume at esther.mendu23@gmail.comPlease feel free to share this post with relevant candidates in your network.#Hiring #MLEngineer #DataEngineer #AzureJobs #MLOps #HyderabadJobs #TechJobs #Hiring… more",
+    "post_snippet": "🚨 We’re Hiring – ML & Data Engineer!📍 Hyderabad | Work From Office – 5 Days/Week💼 Experience: 2–5 YearsLooking for candidates with strong experience in Azure, Data Engineering, Machine Learning & MLOps.📩 Interested candidates can DM me or share their updated resume at esther.mendu23@gmail.comPlease ...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 32,
+    "recruiter_email": "office.learnmore@gmail.com",
+    "all_emails": [
+      "office.learnmore@gmail.com"
+    ],
+    "recruiter_name": "Rajitha Jada",
+    "recruiter_role": "Technical HR Consultant | Talent Acquisition | Sales & Technical Hiring | LearnMore Technologies",
+    "job_role": "ML Engineer",
+    "post_url": "https://www.linkedin.com/in/rajitha-jada-490628264/",
+    "full_post": "🚀 We Are Hiring: Software Trainers (IT Domain) 💻Join Learnmore Technologies, a reputed training institute with branches in:📍 Kundalahalli Gate📍 Kalyan Nagar📍 BTM LayoutWe are looking for passionate and skilled trainers (both full-time and part-time) to teach software and IT-related courses.👩‍🏫 Eligibility:✅ Strong knowledge in software/IT domains✅ Good communication & teaching skills✅ Prior training/teaching experience preferred (but not mandatory)🖥️ Domains We Cover:Python / Java / C / C++Full Stack DevelopmentWeb DevelopmentData Science / Machine LearningCloud Computing (AWS, Azure)DevOpsUI/UXAnd more...📞 Contact: 9036354551📧 Send Your Resume: office.learnmore@gmail.com✨ Join us and help shape future tech professionals!#TrainerJobs #SoftwareTrainer #HiringNow #LearnmoreTechnologies #TeachingJobs #ITJobs #BangaloreJobs #EducationCareers #FullTimeJobs #PartTimeJobs… more",
+    "post_snippet": "🚀 We Are Hiring: Software Trainers (IT Domain) 💻Join Learnmore Technologies, a reputed training institute with branches in:📍 Kundalahalli Gate📍 Kalyan Nagar📍 BTM LayoutWe are looking for passionate and skilled trainers (both full-time and part-time) to teach software and IT-related courses.👩‍🏫 Eligi...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 40,
+    "recruiter_email": "vasanth.convictionhr@gmail.com",
+    "all_emails": [
+      "vasanth.convictionhr@gmail.com"
+    ],
+    "recruiter_name": "S.Vasanth Kumar",
+    "recruiter_role": "--",
+    "job_role": "GenAI Engineer",
+    "post_url": "https://www.linkedin.com/in/s-vasanth-kumar-3b6bb8167/",
+    "full_post": "🚀 We are Hiring! UiPath + AWS Bedrock Developers 🚀Are you an experienced RPA and Generative AI professional looking for your next career leap? We are looking for talented Developers and Senior Developers to join our growing team in Bangalore!Role Name: Developer / Sr Developer (UiPath + AWS Bedrock)Experience: 4 to 8 YearsLocation: BangaloreGrade: C2 / C3ARoles and ResponsibilitiesAgentic AI & Intelligent AutomationBuild intelligent agents using Python integrating LLMs, workflows, tools, and event-driven logicImplement reasoning, planning, memory, and tool-usage capabilities within AI agentsDevelop AI-driven automation use cases such as self-healing bots, decision intelligence, orchestration agents, and predictive automationRPA Development (UiPath)Design, develop, and deploy end-to-end RPA solutions using UiPath (Studio, Orchestrator, Robots)Implement REFramework, Dispatcher/Performer models, and reusable automation componentsIntegrate UiPath bots with AI services, APIs, databases, and cloud platformsOptimize bot performance, scalability, and reliability across environmentsPerform code reviews, exception handling, logging, and bot monitoringAWS & Cloud EngineeringDevelop and deploy AI and automation services on AWSBuild agent-backed services using:AWS LambdaEC2 / ECSS3API GatewayStep FunctionsEventBridgeIntegrate AWS AI/ML services (e.g., Bedrock, SageMaker, Textract, Comprehend – as applicable)Ensure secure IAM roles, cost optimization, scalability, and high availability(Must Have): UiPath + Python + AWS BedrockGood to have:Agentic AI, Claude, Langgraph, Lang ChainHow to Apply:📧 Interested candidates can share their updated resumes directly at: vasanth.convictionhr@gmail.com#UiPath #AWSBedrock #GenAI #RPADeveloper #BangaloreJobs #ITJobsBangalore #TechHiring #UiPathJobs #GenerativeAI #RoboticProcessAutomation #ConvictionHR #CareerOpportunity #HiringNow… more",
+    "post_snippet": "🚀 We are Hiring! UiPath + AWS Bedrock Developers 🚀Are you an experienced RPA and Generative AI professional looking for your next career leap? We are looking for talented Developers and Senior Developers to join our growing team in Bangalore!Role Name: Developer / Sr Developer (UiPath + AWS Bedrock)...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 41,
+    "recruiter_email": "dhaariniacademy@gmail.com",
+    "all_emails": [
+      "dhaariniacademy@gmail.com"
+    ],
+    "recruiter_name": "Prashanth Kannadaguli",
+    "recruiter_role": "Professor of Data Science 20+ Years in Statistics, Machine Learning, ANN, Deep Learning, NLP, Transformers, LLM, GenAI, Agentic AI, ASR, Computer Vision, Autonomous Vehicles, MATLAB, R, PYTHON, TensorFlow, Keras, PyTorch",
+    "job_role": "GenAI Engineer",
+    "post_url": "https://www.linkedin.com/in/prashanth-kannadaguli-74298319/",
+    "full_post": "🤝 Exciting News! Dhaarini AI-Tech Research Academy, Bengaluru has officially signed an MoU with KPI Ladder, Bengaluru — a strategic partnership combining AI training excellence with placement empowerment to accelerate GenAI careers.🚀 The Collaboration at a GlanceDhaarini Academy (AI Trainer Partner):  Known for cutting-edge programs in Machine Learning, Deep Learning, GenAI, LLMOps, Agentic AI, and RAG systems, with MSME-certified training and IEEE publication pathways.KPI Ladder ( KPI Consulting ) (Placements Partner):  A Bengaluru-based talent solutions company specializing in career acceleration, corporate hiring, and placement services, connecting skilled graduates with top-tier employers across IT, AI, and emerging tech domains.🌐 Why This MattersAI-to-Career Pipeline: Learners gain hands-on AI training plus guaranteed placement support.Industry-Ready Skills: From Python & ML foundations to GenAI deployment pipelines, participants graduate as domain-specific AI architects.Placement Excellence: KPI Ladder ensures mock interviews, soft skills training, and direct hiring drives with Bengaluru’s AI startups, GCCs, and enterprise leaders.Research Boost: Opportunities to co-author IEEE/Scopus-indexed papers, enhancing academic and professional credibility.Compliance & Trust: Training aligned with global AI governance frameworks (EU AI Act, DPDP India), ensuring ethical and responsible AI practices.🎯 Impact for GenAI Developers, Educators, Researchers & Product TeamsDevelopers: Gain production-ready AI skills with placement pathways.Educators: Collaborate on curriculum innovation and research publications.Researchers: Access structured projects with publication opportunities.Product Teams: Hire industry-ready AI talent trained in real-world pipelines.📍 Bengaluru Leads the WayThis MoU cements Bengaluru’s position as India’s AI capital, fostering a talent ecosystem where education meets employability.👉 Together, Dhaarini Academy + KPI Ladder are building the future of AI careers — where training excellence meets placement success.📞 Contact: 8867206240 | 📧 dhaariniacademy@gmail.com#AI #MachineLearning #DeepLearning #GenAI #AITraining #Placements #CareerGrowth #AIResearch #AICommunity #AIProjects #AIinEducation #IEEE #FutureOfAI #BengaluruTech #TalentSolutions #AIInnovation… more",
+    "post_snippet": "🤝 Exciting News! Dhaarini AI-Tech Research Academy, Bengaluru has officially signed an MoU with KPI Ladder, Bengaluru — a strategic partnership combining AI training excellence with placement empowerment to accelerate GenAI careers.🚀 The Collaboration at a GlanceDhaarini Academy (AI Trainer Partner)...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
     "in_cooldown": false
   },
   {
     "id": 42,
-    "recruiter_email": "beraarnabi71@gmail.com",
+    "recruiter_email": "sourcewordhr@gmail.com",
     "all_emails": [
-      "beraarnabi71@gmail.com"
+      "sourcewordhr@gmail.com"
     ],
-    "recruiter_name": "Arnabi Bera",
-    "recruiter_role": "Attending ILEAD Collage.Unicorn Hunter | Connecting Top Talent with Innovative Cultures | Talent Acquisition| Passionate about building inclusive workplace | Strategic Talent Acquisition |Driving Engagement & Performance",
-    "job_role": "AI/ML Role",
-    "post_url": "https://www.linkedin.com/in/arnabi-bera-21853b322/",
-    "full_post": "🚀 Urgent Hiring | Multiple Tech Openings | Hyderabad & ChennaiWe're hiring experienced IT professionals for a leading organization. If you're looking for your next career move and match the required skills, we'd love to hear from you!🔹 QA Engineer – Selenium📍 Location: Hyderabad / Chennai (Hybrid – 3 Days WFO)💼 Experience: 10+ Years💰 CTC: Up to ₹22 LPA⏳ Notice Period: Immediate – 30 DaysRequired Skills:✔ Selenium, TestNG, Java✔ SQL & Database Testing✔ Jenkins, Git, Cucumber, Jira, Bitbucket✔ Functional & Automation Testing✔ Agile Methodology✔ Financial Services Domain Experience (Mandatory)➕ Exposure to Agentic AI testing tools is an added advantage.---🔹 Mainframe Developer📍 Location: Hyderabad (Hybrid – 3 Days WFO)💼 Experience: 15+ Years💰 CTC: ₹28–30 LPARequired Skills:✔ COBOL✔ CICS COBOL✔ MQ✔ Db2⚠ Hyderabad local candidates are not eligible for this role.---🔹 Core Java Developer📍 Location: Hyderabad (Hybrid)💼 Experience: 10+ Years💰 CTC: ₹15–27 LPA⏳ Notice Period: Immediate – 30 DaysRequired Skills:✔ Core Java✔ Oracle Database✔ SQL & PL/SQL✔ Angular📩 How to Apply📱 WhatsApp: +91 8100246349📧 Email: beraarnabi71@gmail.com📝 Subject: Profile Name | Preferred Location⚠ Strict Screening Declaration:Please apply only if you meet the mandatory experience, skills, notice period, and location requirements mentioned above. Profiles that do not match the eligibility criteria, have unrelated experience, or fail to meet the mandatory requirements will be rejected without further consideration. Kindly apply responsibly to help us ensure a faster hiring process for qualified professionals.#Hiring #TechJobs #QAEngineer #Selenium #AutomationTesting #MainframeDeveloper #CoreJava #JavaDeveloper #HyderabadJobs #ChennaiJobs #HybridJobs #ImmediateJoiners #ITJobs #Recruitment #CareerOpportunitySanchita Mitra , Poly S , Future Talent advisory ....… more",
-    "post_snippet": "🚀 Urgent Hiring | Multiple Tech Openings | Hyderabad & ChennaiWe're hiring experienced IT professionals for a leading organization. If you're looking for your next career move and match the required skills, we'd love to hear from you!🔹 QA Engineer – Selenium📍 Location: Hyderabad / Chennai (Hybrid – ...",
-    "is_india": true,
-    "post_age_days": 0,
-    "posted_date": "recent",
-    "is_corporate_email": false,
-    "trust_score": 80,
-    "review_needed": true,
-    "scam_flags": [
-      "personal_email_only"
-    ],
-    "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
-    "in_cooldown": false
-  },
-  {
-    "id": 49,
-    "recruiter_email": "theowlcompany.mktg@gmail.com",
-    "all_emails": [
-      "theowlcompany.mktg@gmail.com"
-    ],
-    "recruiter_name": "Laalit Lobo",
-    "recruiter_role": "Brand-Led-Growth Consultant. Ex VP (Mktg) Bombay Shaving Company. Brand Strategy. Performance Marketing. Digital. Marketing Communication. Consumer Products. New Media | Views Are Personal",
-    "job_role": "AI/ML Role",
-    "post_url": "https://www.linkedin.com/in/laalit-lobo/",
-    "full_post": "Am looking to hire a creative content producer for a client of mine. An exciting men’s fashion brand that’s Mumbai based. Someone with 2-3 years experience at a production house or social media agency with some experience in fashion and lifestyle storytelling would be ideal. Someone with fresh ideas, curiosity especially around Gen AI, a refined aesthetic, video and design first mindset and social media native. If interested please send me a note with some work links to theowlcompany.mktg@gmail.com and I’ll connect you to the hiring manager… more",
-    "post_snippet": "Am looking to hire a creative content producer for a client of mine. An exciting men’s fashion brand that’s Mumbai based. Someone with 2-3 years experience at a production house or social media agency with some experience in fashion and lifestyle storytelling would be ideal. Someone with fresh ideas...",
-    "is_india": true,
-    "post_age_days": 0,
-    "posted_date": "recent",
-    "is_corporate_email": false,
-    "trust_score": 80,
-    "review_needed": true,
-    "scam_flags": [
-      "personal_email_only"
-    ],
-    "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
-    "in_cooldown": false
-  },
-  {
-    "id": 51,
-    "recruiter_email": "shwetathakur20003@gmail.com",
-    "all_emails": [
-      "shwetathakur20003@gmail.com"
-    ],
-    "recruiter_name": "Shweta Thakur",
-    "recruiter_role": "MBA Finance | HR Recruiter | Talent Acquisition Specialist | Aspiring Finance Professional",
-    "job_role": "AI Engineer",
-    "post_url": "https://www.linkedin.com/in/shwetathakur2003/",
-    "full_post": "🚨 We're Hiring | Multiple Positions 🚨We're looking for talented professionals to join exciting opportunities across IT, Sales, Manufacturing, Healthcare, Finance, and Corporate functions.Open Positions & Locations:📍 Plant Head – Gurgaon📍 Chartered Accountant (CA) – Indore📍 IoT Platform Engineer – Bangalore📍 Gen AI Engineer – Chennai📍 Snowflake Architect – Chennai📍 Tableau (Cortex) Developer – Chennai📍 Cyber Security Sales Executive – Pune / Mumbai📍 Business Development Professionals – Bangalore📍 Account Executive – Indore📍 SAP Executive (MM/SD) – Indore📍 Operational Manager (E-commerce / Flipkart Ads) – Indore📍 Dermatology Specialist – Ibri, Oman📍 Gastroenterology Specialist – Ibri, Oman📍 Jewellery/Diamond Grader – Chennai📍 Jewellery Engraver – Mumbai📍 Facility Assistance Expert – Bangalore📍 Transition Project Manager – Bangalore✨ ...and many more exciting opportunities!📩 Share your updated resume at:shwetathakur20003@gmail.comRECRUITIA - A Brand of  Manju Workforce SolutionsAman RathoreSonali RaikwarSatish MudaliarShubham R.Anshika S.Please mention the Position Name in the subject line while applying.Know someone who would be a great fit? Tag them or share this post!#Hiring #MultipleOpenings #HiringNow #Jobs #CareerOpportunity #Recruitment #ITJobs #SalesJobs #HealthcareJobs #ManufacturingJobs #FinanceJobs #Recruitia… more",
-    "post_snippet": "🚨 We're Hiring | Multiple Positions 🚨We're looking for talented professionals to join exciting opportunities across IT, Sales, Manufacturing, Healthcare, Finance, and Corporate functions.Open Positions & Locations:📍 Plant Head – Gurgaon📍 Chartered Accountant (CA) – Indore📍 IoT Platform Engineer – Ba...",
-    "is_india": true,
-    "post_age_days": 0,
-    "posted_date": "recent",
-    "is_corporate_email": false,
-    "trust_score": 80,
-    "review_needed": true,
-    "scam_flags": [
-      "personal_email_only"
-    ],
-    "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
-    "in_cooldown": false
-  },
-  {
-    "id": 53,
-    "recruiter_email": "commentsnandamath097@gmail.com",
-    "all_emails": [
-      "commentsnandamath097@gmail.com"
-    ],
-    "recruiter_name": "Nanda s",
-    "recruiter_role": "Client Account Manager  at Quess Corp Limited",
+    "recruiter_name": "RANGANATHA TR",
+    "recruiter_role": "Entero Healthcare Solutions",
     "job_role": "GenAI Engineer",
-    "post_url": "https://www.linkedin.com/in/nanda-s-42324377/",
-    "full_post": "🚨 We're Hiring | Gen AI Engineer (GCP) | Multiple Locations | C2H🚨We're looking for talented Gen AI Engineers with strong Google Cloud Platform (GCP) experience to join a leading enterprise AI transformation team.📍 Locations: Hyderabad | Bangalore | Pune | Chennai👨‍💻 Experience: 5–9 Years🎯 Required Skills✅ Hands-on experience in Gen AI and Agentic AI✅ Strong knowledge of LLMs, RAG, Prompt Engineering & Vector Databases✅ Experience with LangChain, LangGraph, PyTorch, TensorFlow, or Scikit-learn✅ Strong Python programming skills✅ Experience building backend APIs and AI-powered applications✅ Strong Google Cloud Platform (GCP) experience, including:BigQueryComposer (Airflow)DataProcCloud StorageData Pipelines💼 Key Responsibilities✔ Develop production-ready Gen AI and Agentic AI solutions✔ Build intelligent workflows using LLMs and enterprise data✔ Design scalable AI applications and data pipelines on GCP✔ Integrate AI solutions with enterprise APIs and business platforms✔ Collaborate with cross-functional engineering and business teams✔ Follow best practices for AI governance, security, CI/CD, and deployment📩 If you're interested or know someone who fits this role, please share your updated resume or tag suitable professionals in the commentsnandamath097@gmail.com#Hiring #GenAI #AgenticAI #LLM #RAG #PromptEngineering #Python #GCP #GoogleCloud #BigQuery #Airflow #LangChain #LangGraph #MachineLearning #AIJobs #DataEngineering #TechHiring #HyderabadJobs #BangaloreJobs #PuneJobs #ChennaiJobs #HiringNow… more",
-    "post_snippet": "🚨 We're Hiring | Gen AI Engineer (GCP) | Multiple Locations | C2H🚨We're looking for talented Gen AI Engineers with strong Google Cloud Platform (GCP) experience to join a leading enterprise AI transformation team.📍 Locations: Hyderabad | Bangalore | Pune | Chennai👨‍💻 Experience: 5–9 Years🎯 Required ...",
+    "post_url": "https://www.linkedin.com/in/ranganatha-tr-96b51451/",
+    "full_post": "Hiring:  Lead Salesforce Developer | Bangalore (On-site)We are looking for experienced Lead Salesforce Developer with a passion for building scalable Salesforce solutions and leading high-performing teams? We're looking for a dynamic professional to join one of our IT Clients in Bangalore.📍 Location: Bangalore💼 Role: Lead Salesforce Developer👥 Experience: 4+ years in Salesforce development with team management experience📌 Open Positions: 1⏳ Notice Period: Immediate Joiners OnlyRequired QualificationsBE, B.Sc (IT), M.Sc, BCA, MCA, or equivalent IT qualificationNon-IT graduates with relevant Salesforce certificationsSalesforce Certifications: PD1, PD2, and Advanced Developer (Mandatory)Required Technical Skills✅ Salesforce Development (Apex, Triggers, Apex Classes)✅ Lightning Web Components (LWC)✅ JavaScript, HTML, CSS✅ Process Builder & Salesforce Configuration✅ REST API, Web Services, SOAP UI, Postman✅ Gen AI exposure✅ Sales Cloud & Service Cloud expertise✅ Integration experience (3–4 Salesforce integration projects)✅ Strong communication and client-facing skillsKey ResponsibilitiesLead and mentor the Salesforce development team.Design, develop, test, and deploy Salesforce solutions.Manage client interactions and project delivery.Build scalable integrations using REST/SOAP APIs.Customize and configure Salesforce using declarative and programmatic approaches.Work with Sales Cloud, Service Cloud, Reports, Dashboards, and Lightning components.Ensure best practices in architecture, development, and deployment.📩 If you're interested or know someone who would be a great fit, send your resume to sourcewordhr@gmail.com/9845033377.#Hiring #Salesforce #LeadDeveloper #SalesforceDeveloper #LWC #Apex #SalesCloud #ServiceCloud #RESTAPI #Integration #GenAI #BangaloreJobs #ImmediateJoiners #TechJobs #HiringNow #CareerOpportunity #ITJobs #SalesforceCareers… more",
+    "post_snippet": "Hiring:  Lead Salesforce Developer | Bangalore (On-site)We are looking for experienced Lead Salesforce Developer with a passion for building scalable Salesforce solutions and leading high-performing teams? We're looking for a dynamic professional to join one of our IT Clients in Bangalore.📍 Location...",
     "is_india": true,
     "post_age_days": 0,
     "posted_date": "recent",
@@ -146,21 +346,21 @@
       "personal_email_only"
     ],
     "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
+    "collected_at": "2026-07-25 20:26:36",
     "in_cooldown": false
   },
   {
-    "id": 54,
-    "recruiter_email": "harshitacareer.connect@gmail.com",
+    "id": 44,
+    "recruiter_email": "9427907672payal.shreehr@gmail.com",
     "all_emails": [
-      "harshitacareer.connect@gmail.com"
+      "9427907672payal.shreehr@gmail.com"
     ],
-    "recruiter_name": "Harshita Yadav",
-    "recruiter_role": "Human Resources & Recruitment Professional Specialist || Empowering carrer ||Building High-Performing Teams ||Remote Work Recruiter",
-    "job_role": "AI/ML Role",
-    "post_url": "https://www.linkedin.com/in/harshita-yadav-31125132a/",
-    "full_post": "🚀 Hexaware Technologies Hiring Freshers – Apply Now!!💼 Role: Gen AI Developer Associate🎓 Education: Bachelor's Degree in Computer Science, Mathematics, Engineering, or a Related Field🧑‍💻 Experience: Freshers (0 to 1 Year Only)📍 Location: Pan India🔗 Apply Here: https://rb.gy/av0t8n📩 Interested candidates are requested to share their updated resume at: harshitacareer.connect@gmail.comShare this opportunity with your friends! … more",
-    "post_snippet": "🚀 Hexaware Technologies Hiring Freshers – Apply Now!!💼 Role: Gen AI Developer Associate🎓 Education: Bachelor's Degree in Computer Science, Mathematics, Engineering, or a Related Field🧑‍💻 Experience: Freshers (0 to 1 Year Only)📍 Location: Pan India🔗 Apply Here: https://rb.gy/av0t8n📩 Interested candid...",
+    "recruiter_name": "Payal Prajapati",
+    "recruiter_role": "Open to collaborating with startups and IT companies for hiring support With 7+ years of recruitment experience,I specialize in IT roles & mid-level If you have any current or upcoming requirements,feel free to connect",
+    "job_role": "ML Engineer",
+    "post_url": "https://www.linkedin.com/in/payal-prajapati-a0991a145/",
+    "full_post": "Hello Everyone,Excellent Opportunity for you...Gen AI ArchitectExperience required 5+ YearsJob DescriptionThe Gen AI Solution Architect is responsible for designing, implementing, and overseeing artificial intelligence solutions within the organization. They collaborate with cross-functional teams to understand business requirements and develop AI strategies that drive innovation and business growth.ResponsibilitiesLead the design and implementation of AI solutions to address business challenges.Collaborate with data scientists and engineers to develop AI models and algorithms.Evaluate and select appropriate AI technologies and tools for specific projects.Ensure the scalability, security, and performance of AI solutions.Provide technical guidance and support to project teams.Stay updated on industry trends and best practices in AI.QualificationsBachelor's or Master's degree in Computer Science, Engineering, or related field.Proven experience in designing and implementing AI solutions.Strong programming skills in languages such as Python, R, or Java.Knowledge of machine learning techniques and algorithms.Excellent problem-solving and analytical abilities.Effective communication and teamwork skills.Payal PrajapatiIndependent HR ConsultantShree HR ServicesStrategic Hiring Partner | IT & Non-IT RecruitmentAhmedabad, Gujarat, India+91 9427907672payal.shreehr@gmail.com… more",
+    "post_snippet": "Hello Everyone,Excellent Opportunity for you...Gen AI ArchitectExperience required 5+ YearsJob DescriptionThe Gen AI Solution Architect is responsible for designing, implementing, and overseeing artificial intelligence solutions within the organization. They collaborate with cross-functional teams t...",
     "is_india": true,
     "post_age_days": 0,
     "posted_date": "recent",
@@ -171,21 +371,21 @@
       "personal_email_only"
     ],
     "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
+    "collected_at": "2026-07-25 20:26:36",
     "in_cooldown": false
   },
   {
-    "id": 71,
-    "recruiter_email": "kritikavarshneyhrcoordinator@gmail.com",
+    "id": 63,
+    "recruiter_email": "skypeakjobs@gmail.com",
     "all_emails": [
-      "kritikavarshneyhrcoordinator@gmail.com"
+      "skypeakjobs@gmail.com"
     ],
-    "recruiter_name": "Manjulata Sahoo",
-    "recruiter_role": "HR & Team Management || Helping Students & Freshers Build Career",
-    "job_role": "Data Scientist",
-    "post_url": "https://www.linkedin.com/in/manjulata-sahoo-86667b373/",
-    "full_post": "We're Hiring | Software Engineer / IT Professionals📍 Location: Bengaluru / Hyderabad / Pune / Chennai / Noida (Hybrid/Remote/On-site) Job Type: Full-Time Industry: Information Technology (IT Services & Software Development) Salary: Best in Industry (Based on Skills & Experience) Experience: 0–8+ Years (Freshers & Experienced Professionals Welcome)pen Roles:Software EngineerFull Stack DeveloperFrontend/Backend DeveloperJava / Python / .NET DeveloperReact.js / Node.js DeveloperDevOps EngineerCloud Engineer (AWS/Azure)QA Automation TesterData Analyst / Data ScientistAI/ML EngineerDrop a \"#Yes\" in the comments and share your CV at kritikavarshneyhrcoordinator@gmail.com#Tech #Opportunities #odishajobs #panindia #career… more",
-    "post_snippet": "We're Hiring | Software Engineer / IT Professionals📍 Location: Bengaluru / Hyderabad / Pune / Chennai / Noida (Hybrid/Remote/On-site) Job Type: Full-Time Industry: Information Technology (IT Services & Software Development) Salary: Best in Industry (Based on Skills & Experience) Experience: 0–8+ Yea...",
+    "recruiter_name": "Pratiksha Rokade",
+    "recruiter_role": "Co-founder- SkyPeak Management Services",
+    "job_role": "GenAI Engineer",
+    "post_url": "https://www.linkedin.com/in/pratiksha-rokade-87ba2823a/",
+    "full_post": "🚀 We Are Hiring: Senior Data Engineer 🚀We are looking for a hands-on, delivery-focused Senior Data Engineer to join our Data & AI Practice. If you enjoy solving complex data challenges and applying strong engineering discipline to scale modern data solutions, we want you!📌 Key Details:•\tRole: Senior Data Engineer•\tLocation: Mumbai (Hybrid Model – 3 days/week)•\tExperience Required: 5+ Years•\tNotice Period: Immediate Joiners Only💻 What You'll Be Doing:•\tDesigning, building, and operating reliable data pipelines using modern ETL/ELT approaches.•\tEngineering cloud-native data platforms, primarily on AWS (with Azure exposure where required).•\tWorking with Databricks, PostgreSQL, Aurora, and distributed processing frameworks.•\tOptimizing data performance, reliability, and data quality in live environments.•\tMentoring junior engineers and collaborating with data scientists and AI teams.🎯 What You'll Bring:•\tStrong hands-on data engineering skills using Databricks (recent experience is a must).•\tStrong programming proficiency in Python, Java, Spark, and advanced SQL.•\tProven experience building and running both batch and streaming pipelines in production.•\tExperience making architectural design decisions in complex enterprise environments.•\tPrior financial services (FS) domain experience is highly preferred.🌟 Nice to Have:•\tExperience enabling ML, AI, or GenAI workloads.•\tExperience working in regulated or security-conscious environments.📩 How to Apply: skypeakjobs@gmail.com#Hiring #DataEngineer #DataJobs #MumbaiJobs #Databricks #Python #AWS #ImmediateJoiner #TechJobs… more",
+    "post_snippet": "🚀 We Are Hiring: Senior Data Engineer 🚀We are looking for a hands-on, delivery-focused Senior Data Engineer to join our Data & AI Practice. If you enjoy solving complex data challenges and applying strong engineering discipline to scale modern data solutions, we want you!📌 Key Details:•\tRole: Senior...",
     "is_india": true,
     "post_age_days": 0,
     "posted_date": "recent",
@@ -196,7 +396,32 @@
       "personal_email_only"
     ],
     "source": "playwright_local",
-    "collected_at": "2026-07-24 23:15:15",
+    "collected_at": "2026-07-25 20:26:36",
+    "in_cooldown": false
+  },
+  {
+    "id": 69,
+    "recruiter_email": "information.devnaitconsulting@gmail.com",
+    "all_emails": [
+      "information.devnaitconsulting@gmail.com"
+    ],
+    "recruiter_name": "Pavan L",
+    "recruiter_role": "Co- Founder and CEO",
+    "job_role": "Data Engineer",
+    "post_url": "https://www.linkedin.com/in/pavan-lilani/",
+    "full_post": "We're Hiring | GCP Data Engineer | 6–10 YearsWe're looking for an experienced GCP Data Engineer to join our growing team! If you're passionate about building scalable data solutions and have strong SQL & Python skills, we'd love to connect with you.Location: Bangalore | Hyderabad | Chennai | Gurgaon | PuneWork Mode: Hybrid (3 days/week from office)Budget: Up to ₹1.6 Lakhs per monthExperience: 6–10 YearsKey Skills:✅ Strong SQL & Python✅ Hands-on experience with Cloud platforms (GCP preferred)✅ Excellent problem-solving and analytical skills✅ Strong attention to detail✅ Good communication and stakeholder management skillsGood to Have:✔ Databricks✔ Apache AirflowMandatory Requirements:UANLinkedIn ProfileIf you're interested or know someone who would be a great fit, please share your updated resume along with your LinkedIn profile and UAN details.📩 Feel free to apply or reach out via DM for more information.Devnaitconsulting@gmail.com#Hiring #DataEngineer #GCP #GoogleCloud #SQL #Python #Databricks #Airflow #DataEngineering #HybridJobs #BangaloreJobs #HyderabadJobs #ChennaiJobs #GurgaonJobs #PuneJobs #TechHiring… more",
+    "post_snippet": "We're Hiring | GCP Data Engineer | 6–10 YearsWe're looking for an experienced GCP Data Engineer to join our growing team! If you're passionate about building scalable data solutions and have strong SQL & Python skills, we'd love to connect with you.Location: Bangalore | Hyderabad | Chennai | Gurgaon...",
+    "is_india": true,
+    "post_age_days": 0,
+    "posted_date": "recent",
+    "is_corporate_email": false,
+    "trust_score": 80,
+    "review_needed": true,
+    "scam_flags": [
+      "personal_email_only"
+    ],
+    "source": "playwright_local",
+    "collected_at": "2026-07-25 20:26:36",
     "in_cooldown": false
   }
 ]
