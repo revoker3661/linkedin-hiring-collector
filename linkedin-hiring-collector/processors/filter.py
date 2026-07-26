@@ -6,6 +6,7 @@ Takes raw posts from any collector and returns structured, qualified leads.
 """
 
 import re
+import hashlib
 import logging
 from datetime import datetime, timezone
 from typing import Optional, Tuple
@@ -17,7 +18,16 @@ from config import (
     ROLE_KEYWORDS,
     PERSONAL_EMAIL_DOMAINS,
     BLOCKED_EMAILS,
+    BLOCKED_EMAIL_DOMAINS,
+    BLOCKED_EMAIL_LOCAL_PARTS,
+    FOREIGN_GEO_KEYWORDS,
 )
+
+try:
+    from email_validator import EmailNotValidError, validate_email
+except ImportError:  # pragma: no cover - requirements.txt installs it
+    EmailNotValidError = ValueError
+    validate_email = None
 
 logger = logging.getLogger("LinkedInCollector.Filter")
 
@@ -65,13 +75,45 @@ def is_valid_post_url(url: str) -> bool:
     if re.search(r"/company/[^/]+/about/?$", url_clean):
         return False
 
-    # Must have a post identifier or profile slug
-    has_activity = "urn:li:activity" in url_clean or "activity-" in url_clean
-    has_post_slug = bool(re.search(r"/posts/[a-zA-Z0-9_\-]+", url_clean))
-    has_feed = "/feed/update/" in url_clean
-    has_profile = "/in/" in url_clean
+    # Profiles are contacts, not post permalinks.
+    if "/in/" in url_clean:
+        return False
 
-    return has_activity or has_post_slug or has_feed or has_profile
+    has_activity = bool(
+        re.search(r"/feed/update/urn:li:activity:\d+", url_clean, re.IGNORECASE)
+    )
+    has_post_slug = bool(
+        re.search(
+            r"/posts/[^/?#]*-(?:activity|share|ugcpost)-\d+",
+            url_clean,
+            re.IGNORECASE,
+        )
+    )
+    return has_activity or has_post_slug
+
+
+def build_post_key(post: dict, valid_post_url: str, text: str) -> tuple[str, str]:
+    """
+    Return a stable internal identity even when LinkedIn exposes no permalink.
+
+    The second tuple value is the content fingerprint included in downstream
+    records and mail-queue inputs.
+    """
+    supplied = (post.get("content_fingerprint") or "").strip().lower()
+    if re.fullmatch(r"[a-f0-9]{64}", supplied):
+        fingerprint = supplied
+    else:
+        normalized_text = " ".join((text or "").split()).strip()
+        author_identity = (
+            post.get("author_profile_url")
+            or post.get("author_name")
+            or ""
+        ).strip()
+        fingerprint = hashlib.sha256(
+            f"{author_identity}\n{normalized_text}".encode("utf-8")
+        ).hexdigest()
+
+    return f"linkedin-content:{fingerprint}", fingerprint
 
 
 def has_hiring_intent(text: str) -> tuple[bool, bool]:
@@ -88,26 +130,37 @@ def has_hiring_intent(text: str) -> tuple[bool, bool]:
 
 
 def extract_emails(text: str) -> list[str]:
-    """Extract all unique, valid emails from post text."""
+    """Extract unique, syntactically validated, non-placeholder emails."""
     found = EMAIL_REGEX.findall(text)
     emails = []
     seen = set()
     for email in found:
         email = email.lower().strip().rstrip(".,;:()")
-        
-        # Clean trailing text attached to TLD (e.g. .comsubject -> .com)
-        email = re.sub(r'\.(com|in|net|org|co|io|ai|us|uk|edu|gov|co\.in|info|biz)([a-z]{2,})$', r'.\1', email)
-        
         if email in BLOCKED_EMAILS:
             continue
-        # Skip image/file extensions
         if email.endswith((".png", ".jpg", ".gif", ".svg", ".jpeg", ".pdf", ".mp4", ".webp")):
             continue
-        if len(email) < 6 or "." not in email.split("@")[-1]:
+        local_part, _, domain = email.partition("@")
+        if (
+            not local_part
+            or domain in BLOCKED_EMAIL_DOMAINS
+            or local_part in BLOCKED_EMAIL_LOCAL_PARTS
+        ):
             continue
-        if email not in seen:
-            seen.add(email)
-            emails.append(email)
+        if validate_email is not None:
+            try:
+                email = validate_email(
+                    email,
+                    check_deliverability=False,
+                ).normalized.lower()
+            except EmailNotValidError:
+                continue
+        elif len(email) < 6 or "." not in domain:
+            continue
+        if email in seen:
+            continue
+        seen.add(email)
+        emails.append(email)
     return emails
 
 
@@ -139,7 +192,36 @@ def check_india_match(text: str, author: str) -> bool:
     if not INDIA_ONLY:
         return True
     combined = (text + " " + author).lower()
-    return any(kw in combined for kw in INDIA_KEYWORDS)
+    if any(
+        re.search(rf"(?<!\w){re.escape(keyword)}(?!\w)", combined)
+        for keyword in FOREIGN_GEO_KEYWORDS
+    ):
+        return False
+    return any(
+        re.search(rf"(?<!\w){re.escape(keyword)}(?!\w)", combined)
+        for keyword in INDIA_KEYWORDS
+    )
+
+
+def is_candidate_open_to_work(text: str) -> bool:
+    """Reject candidate self-promotion rather than employer hiring outreach."""
+    normalized = " ".join((text or "").lower().split())
+    direct_patterns = [
+        r"\bopen\s+to\s+work\b",
+        r"#\s*opentowork\b",
+        r"\bactively\s+(?:looking|seeking)\s+for\s+(?:a\s+)?(?:job|role|opportunit)",
+        r"\bseeking\s+(?:my\s+)?next\s+(?:role|opportunit)",
+        r"\bavailable\s+for\s+immediate\s+join",
+    ]
+    if any(re.search(pattern, normalized) for pattern in direct_patterns):
+        return True
+    return (
+        bool(re.search(r"#\s*immediatejoiner\b", normalized))
+        and any(
+            first_person in normalized
+            for first_person in ("i am", "i'm", "my profile", "my experience")
+        )
+    )
 
 
 def compute_trust_score(
@@ -207,12 +289,15 @@ def process_post(post: dict, index: int) -> Tuple[Optional[dict], Optional[str]]
     Returns (qualified_lead_dict, None) or (None, rejection_reason).
     """
     text = post.get("full_post") or post.get("text", "")
-    url  = (post.get("post_url") or "").split("?")[0].strip()
+    candidate_url = (post.get("post_url") or "").split("?")[0].strip()
+    url = candidate_url if is_valid_post_url(candidate_url) else ""
+    post_key, fingerprint = build_post_key(post, url, text)
 
-    # ── Filter 1: Valid post URL (not a company channel page) ─────────────────
-    if not is_valid_post_url(url):
-        logger.debug(f"SKIP (invalid post URL): {url}")
-        return None, "invalid post URL"
+    # LinkedIn's current content-search cards often omit a permalink. Full post
+    # content plus its stable fingerprint is sufficient for mail preparation.
+    if not text.strip():
+        logger.debug("SKIP (empty post content)")
+        return None, "empty post content"
 
     age_days    = post.get("age_days", -1)
     posted_date = post.get("posted_date", "unknown")
@@ -225,30 +310,35 @@ def process_post(post: dict, index: int) -> Tuple[Optional[dict], Optional[str]]
         logger.debug(f"SKIP (too short, {len(text)} chars): {url}")
         return None, "too short"
 
-    # ── Filter 3: Hiring intent check ─────────────────────────────────────────
+    # ── Filter 3: Candidate self-promotion ────────────────────────────────────
+    if is_candidate_open_to_work(text):
+        logger.debug("SKIP (candidate open-to-work post): %s", post_key)
+        return None, "candidate open to work"
+
+    # ── Filter 4: Hiring intent check ─────────────────────────────────────────
     has_intent, is_news = has_hiring_intent(text)
     if is_news and len(text) < 800:
         logger.debug(f"SKIP (news article masquerading as post): {url}")
         return None, "news article"
 
-    # ── Filter 4: Date ────────────────────────────────────────────────────────
+    # ── Filter 5: Date ────────────────────────────────────────────────────────
     is_fresh, age_days = check_date_filter(age_days, posted_date)
     if not is_fresh:
         logger.debug(f"SKIP (too old, {age_days}d): {url}")
         return None, f"too old ({age_days}d)"
 
-    # ── Filter 5: Role match ──────────────────────────────────────────────────
+    # ── Filter 6: Role match ──────────────────────────────────────────────────
     if not check_role_match(text):
         logger.debug(f"SKIP (no role match): {url}")
         return None, "no role match"
 
-    # ── Filter 6: Extract emails ──────────────────────────────────────────────
+    # ── Filter 7: Extract and validate emails ─────────────────────────────────
     emails = extract_emails(text)
     if not emails:
         logger.debug(f"SKIP (no email found): {url}")
         return None, "no email found"
 
-    # ── Filter 7: India geo ───────────────────────────────────────────────────
+    # ── Filter 8: India geo ───────────────────────────────────────────────────
     is_india = check_india_match(text, author_name)
     if INDIA_ONLY and not is_india:
         logger.debug(f"SKIP (not India): {url}")
@@ -292,6 +382,8 @@ def process_post(post: dict, index: int) -> Tuple[Optional[dict], Optional[str]]
         "recruiter_role":     author_role,
         "job_role":           job_role,
         "post_url":           url,
+        "post_key":           post_key,
+        "content_fingerprint": fingerprint,
         "full_post":          text,
         "post_snippet":       text[:300] + "..." if len(text) > 300 else text,
         "is_india":           is_india,

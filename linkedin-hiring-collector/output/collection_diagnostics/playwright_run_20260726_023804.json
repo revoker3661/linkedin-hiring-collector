@@ -1,0 +1,128 @@
+{
+  "started_at": "2026-07-26T02:38:04",
+  "timeframe": "past-week",
+  "settings": {
+    "target_unique_posts": 30,
+    "max_cycles": 20,
+    "end_confirmations": 3,
+    "growth_timeout_seconds": 4.0,
+    "query_retries": 1,
+    "resolve_missing_urls": true,
+    "url_resolution_attempts": 3
+  },
+  "queries": [
+    {
+      "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\"",
+      "attempts": 1,
+      "status": "target_reached",
+      "stop_reason": "Captured 30 unique cards (target 30)",
+      "cycles": [
+        {
+          "cycle": 1,
+          "new_unique_posts": 5,
+          "total_unique_posts": 8,
+          "resolved_post_urls": 8,
+          "dom_cards": 9,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 2019.199951171875,
+          "scroll_after": 2019.199951171875,
+          "scroll_height_before": 2631,
+          "scroll_height_after": 2631,
+          "moved_pixels": 0,
+          "bottom_gap": 0.800048828125,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 4.0
+        },
+        {
+          "cycle": 2,
+          "new_unique_posts": 10,
+          "total_unique_posts": 18,
+          "resolved_post_urls": 18,
+          "dom_cards": 19,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 4459.2001953125,
+          "scroll_after": 4499.2001953125,
+          "scroll_height_before": 5110,
+          "scroll_height_after": 5110,
+          "moved_pixels": 40.0,
+          "bottom_gap": 0,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 4.0
+        },
+        {
+          "cycle": 3,
+          "new_unique_posts": 6,
+          "total_unique_posts": 24,
+          "resolved_post_urls": 24,
+          "dom_cards": 25,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 6183.2001953125,
+          "scroll_after": 6376.7998046875,
+          "scroll_height_before": 6988,
+          "scroll_height_after": 6988,
+          "moved_pixels": 193.599609375,
+          "bottom_gap": 0.2001953125,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 4.0
+        },
+        {
+          "cycle": 4,
+          "new_unique_posts": 5,
+          "total_unique_posts": 29,
+          "resolved_post_urls": 29,
+          "dom_cards": 30,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 7269.60009765625,
+          "scroll_after": 7269.60009765625,
+          "scroll_height_before": 7881,
+          "scroll_height_after": 7921,
+          "moved_pixels": 0,
+          "bottom_gap": 40.39990234375,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 1.57
+        },
+        {
+          "cycle": 5,
+          "new_unique_posts": 1,
+          "total_unique_posts": 30,
+          "resolved_post_urls": 30,
+          "dom_cards": 31,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 7496,
+          "scroll_after": 7496,
+          "scroll_height_before": 8107,
+          "scroll_height_after": 8107,
+          "moved_pixels": 0,
+          "bottom_gap": 0,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 0.08
+        }
+      ],
+      "checkpoint_path": "D:\\New folder\\linkedin-hiring-collector\\output\\checkpoints\\playwright_20260726_023804_q01_00115c1e92.json",
+      "summary": {
+        "unique_cards": 30,
+        "resolved_post_urls": 30,
+        "unresolved_post_urls": 0,
+        "cycles_completed": 5
+      }
+    }
+  ],
+  "status": "completed",
+  "finished_at": "2026-07-26T02:38:54",
+  "summary": {
+    "queries_attempted": 1,
+    "unique_posts": 30,
+    "resolved_post_urls": 30,
+    "unresolved_post_urls": 0
+  }
+}

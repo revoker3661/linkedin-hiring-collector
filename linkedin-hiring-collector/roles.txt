@@ -1,0 +1,18 @@
+# Active LinkedIn content searches.
+#
+# One query per line. Lines beginning with # are ignored.
+# To scrape only one role, comment out every other active line.
+# You may edit the Boolean search format whenever your findings improve it.
+
+"Hiring" AND "AI Engineer" AND "gmail.com"
+"Hiring" AND "Machine Learning Engineer" AND "gmail.com"
+"Hiring" AND "Gen AI Engineer" AND "gmail.com"
+"Hiring" AND "Data Scientist" AND "gmail.com"
+"Hiring" AND "Data Engineer" AND "gmail.com"
+"Hiring" AND "Python Developer" AND "gmail.com"
+
+# Optional searches — remove the leading # to enable them.
+# "Hiring" AND "NLP Engineer" AND "gmail.com"
+# "Hiring" AND "RAG Engineer" AND "gmail.com"
+# "Hiring" AND "Agentic AI Engineer" AND "gmail.com"
+# "Hiring" AND "LLM Engineer" AND "gmail.com"

@@ -1,0 +1,204 @@
+{
+  "run_id": "2026-07-26_06-17-41",
+  "started_at": "2026-07-26T06:17:41",
+  "finished_at": "2026-07-26T06:42:52",
+  "status": "completed",
+  "source": "local",
+  "dry_run": false,
+  "roles": [
+    {
+      "label": "AI Engineer",
+      "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\""
+    },
+    {
+      "label": "Machine Learning Engineer",
+      "query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\""
+    },
+    {
+      "label": "Gen AI Engineer",
+      "query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\""
+    },
+    {
+      "label": "Data Scientist",
+      "query": "\"Hiring\" AND \"Data Scientist\" AND \"gmail.com\""
+    },
+    {
+      "label": "Data Engineer",
+      "query": "\"Hiring\" AND \"Data Engineer\" AND \"gmail.com\""
+    },
+    {
+      "label": "Python Developer",
+      "query": "\"Hiring\" AND \"Python Developer\" AND \"gmail.com\""
+    }
+  ],
+  "phases": {
+    "past_24h": {
+      "timeframe": "past-24h",
+      "interrupted": false,
+      "sources": [
+        "local (86 raw)"
+      ],
+      "collection_report": "",
+      "queries": [
+        {
+          "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Recovered completed query checkpoint",
+          "summary": {
+            "unique_cards": 32,
+            "resolved_post_urls": 7
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Recovered completed query checkpoint",
+          "summary": {
+            "unique_cards": 5,
+            "resolved_post_urls": 1
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Data Scientist\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Recovered completed query checkpoint",
+          "summary": {
+            "unique_cards": 20,
+            "resolved_post_urls": 9
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Data Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Recovered completed query checkpoint",
+          "summary": {
+            "unique_cards": 41,
+            "resolved_post_urls": 7
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Python Developer\" AND \"gmail.com\"",
+          "status": "feed_exhausted_recovered",
+          "stop_reason": "Recovered from the final atomic checkpoint",
+          "summary": {
+            "unique_cards": 24,
+            "resolved_post_urls": 0
+          }
+        }
+      ],
+      "stats": {
+        "scanned": 86,
+        "qualified": 25,
+        "same_run_duplicates": 0,
+        "historical_duplicates": 0,
+        "cooldown": 13,
+        "filtered_out": 61
+      },
+      "outputs": [
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\qualified_leads_24h.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\qualified_leads_24h.csv",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\rejected_posts_24h.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\rejected_posts_24h.csv",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_24h.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_24h.jsonl",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_24h.csv"
+      ],
+      "recovered_from_checkpoints": true
+    },
+    "past_7d": {
+      "timeframe": "past-week",
+      "interrupted": false,
+      "sources": [
+        "local (464 raw)"
+      ],
+      "collection_report": "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\diagnostics\\playwright_run_20260726_063355_past-week.json",
+      "queries": [
+        {
+          "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Feed end confirmed by 5 consecutive stable bottom, height, final-position, and final-card checks",
+          "summary": {
+            "unique_cards": 145,
+            "resolved_post_urls": 32,
+            "unresolved_post_urls": 113,
+            "cycles_completed": 56
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Feed end confirmed by 5 consecutive stable bottom, height, final-position, and final-card checks",
+          "summary": {
+            "unique_cards": 56,
+            "resolved_post_urls": 19,
+            "unresolved_post_urls": 37,
+            "cycles_completed": 33
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Feed end confirmed by 5 consecutive stable bottom, height, final-position, and final-card checks",
+          "summary": {
+            "unique_cards": 19,
+            "resolved_post_urls": 2,
+            "unresolved_post_urls": 17,
+            "cycles_completed": 11
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Data Scientist\" AND \"gmail.com\"",
+          "status": "feed_exhausted",
+          "stop_reason": "Feed end confirmed by 5 consecutive stable bottom, height, final-position, and final-card checks",
+          "summary": {
+            "unique_cards": 51,
+            "resolved_post_urls": 17,
+            "unresolved_post_urls": 34,
+            "cycles_completed": 26
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Data Engineer\" AND \"gmail.com\"",
+          "status": "target_reached",
+          "stop_reason": "Captured 152 unique cards (target 150)",
+          "summary": {
+            "unique_cards": 152,
+            "resolved_post_urls": 28,
+            "unresolved_post_urls": 124,
+            "cycles_completed": 51
+          }
+        },
+        {
+          "query": "\"Hiring\" AND \"Python Developer\" AND \"gmail.com\"",
+          "status": "target_reached",
+          "stop_reason": "Captured 150 unique cards (target 150)",
+          "summary": {
+            "unique_cards": 150,
+            "resolved_post_urls": 10,
+            "unresolved_post_urls": 140,
+            "cycles_completed": 49
+          }
+        }
+      ],
+      "stats": {
+        "scanned": 464,
+        "qualified": 106,
+        "same_run_duplicates": 85,
+        "historical_duplicates": 0,
+        "cooldown": 40,
+        "filtered_out": 273
+      },
+      "outputs": [
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\qualified_leads_7d.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\qualified_leads_7d.csv",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\rejected_posts_7d.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\rejected_posts_7d.csv",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_7d.json",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_7d.jsonl",
+        "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41\\mail_queue_7d.csv"
+      ]
+    }
+  },
+  "run_directory": "D:\\New folder\\linkedin-hiring-collector\\output\\runs\\2026-07-26_06-17-41",
+  "persistent_seen_posts": 465
+}

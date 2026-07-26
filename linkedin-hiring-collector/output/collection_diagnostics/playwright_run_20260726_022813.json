@@ -1,0 +1,73 @@
+{
+  "started_at": "2026-07-26T02:28:13",
+  "timeframe": "past-week",
+  "settings": {
+    "target_unique_posts": 12,
+    "max_cycles": 20,
+    "end_confirmations": 3,
+    "growth_timeout_seconds": 4.0,
+    "query_retries": 0,
+    "resolve_missing_urls": true
+  },
+  "queries": [
+    {
+      "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\"",
+      "attempts": 1,
+      "status": "target_reached",
+      "stop_reason": "Captured 18 unique cards (target 12)",
+      "cycles": [
+        {
+          "cycle": 1,
+          "new_unique_posts": 8,
+          "total_unique_posts": 11,
+          "resolved_post_urls": 11,
+          "dom_cards": 12,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 2569.60009765625,
+          "scroll_after": 2609.60009765625,
+          "scroll_height_before": 3220,
+          "scroll_height_after": 3220,
+          "moved_pixels": 40.0,
+          "bottom_gap": 0,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 4.0
+        },
+        {
+          "cycle": 2,
+          "new_unique_posts": 7,
+          "total_unique_posts": 18,
+          "resolved_post_urls": 18,
+          "dom_cards": 19,
+          "scroll_root": "element:main:workspace",
+          "scroll_before": 4459.2001953125,
+          "scroll_after": 4499.2001953125,
+          "scroll_height_before": 5110,
+          "scroll_height_after": 5110,
+          "moved_pixels": 40.0,
+          "bottom_gap": 0,
+          "at_bottom": true,
+          "end_confirmation_count": 0,
+          "clicked_load_more": false,
+          "wait_seconds": 4.0
+        }
+      ],
+      "checkpoint_path": "D:\\New folder\\linkedin-hiring-collector\\output\\checkpoints\\playwright_20260726_022813_q01_00115c1e92.json",
+      "summary": {
+        "unique_cards": 18,
+        "resolved_post_urls": 18,
+        "unresolved_post_urls": 0,
+        "cycles_completed": 2
+      }
+    }
+  ],
+  "status": "completed",
+  "finished_at": "2026-07-26T02:28:45",
+  "summary": {
+    "queries_attempted": 1,
+    "unique_posts": 18,
+    "resolved_post_urls": 18,
+    "unresolved_post_urls": 0
+  }
+}

@@ -21,6 +21,7 @@ BASE_DIR    = Path(__file__).parent
 STORAGE_DIR = BASE_DIR / "storage"
 OUTPUT_DIR  = BASE_DIR / "output"
 LOGS_DIR    = BASE_DIR / "logs"
+ROLES_PATH  = BASE_DIR / "roles.txt"
 
 for d in [STORAGE_DIR, OUTPUT_DIR, LOGS_DIR]:
     d.mkdir(exist_ok=True)
@@ -36,21 +37,18 @@ INDIA_ONLY        = True       # Set False for global leads
 SAVE_FULL_POST    = True       # Save full post text in output
 
 # ── Search Queries ─────────────────────────────────────────────────────────────
-# These are used by BOTH the Voyager API and Apify collector.
-# Keep them natural-language (not boolean AND) for Apify; Voyager handles raw keywords.
-SEARCH_QUERIES = [
-    '"Hiring" AND "AI Engineer" AND "gmail.com"',
-    '"Hiring" AND "Python" AND "gmail.com"',
-    '"Hiring" AND "NLP" AND "gmail.com"',
-    '"Hiring" AND "Machine Learning" AND "gmail.com"',
-    '"Hiring" AND "Agentic AI" AND "gmail.com"',
-    '"Hiring" AND "Gen AI" AND "gmail.com"',
-    '"Hiring" AND "LLM" AND "gmail.com"',
-    '"Hiring" AND "Data Scientist" AND "gmail.com"',
-    '"Hiring" AND "Data Engineer" AND "gmail.com"',
-    '"Hiring" AND "RAG Engineer" AND "gmail.com"',
-    '"Hiring" AND "Deep Learning" AND "gmail.com"',
-]
+def load_search_queries(path: Path = ROLES_PATH) -> list[str]:
+    """Load active role queries; blank and whole-line comments are ignored."""
+    if not path.exists():
+        raise FileNotFoundError(f"Role search file not found: {path}")
+    return [
+        line.strip()
+        for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.lstrip().startswith("#")
+    ]
+
+
+SEARCH_QUERIES = load_search_queries()
 
 # ── Role Keywords (post must match at least one) ───────────────────────────────
 ROLE_KEYWORDS = [
@@ -68,12 +66,26 @@ INDIA_KEYWORDS = [
     "remote india", "pan india", "work from india",
 ]
 
+# Foreign-market mentions are a hard exclusion even if a post also contains a
+# generic word such as "remote". This intentionally favors India precision.
+FOREIGN_GEO_KEYWORDS = [
+    "usa", "united states", "canada", "uk", "united kingdom", "australia",
+    "germany", "netherlands", "ireland", "switzerland", "kuwait", "uae",
+    "united arab emirates", "dubai", "singapore", "europe",
+]
+
 # ── Scam / Spam Signals (email from these domains → mark review_needed = True) ─
 PERSONAL_EMAIL_DOMAINS = {"gmail.com", "yahoo.com", "hotmail.com", "outlook.com", "rediffmail.com"}
 
 # ── Blocked Emails (always skip) ──────────────────────────────────────────────
 BLOCKED_EMAILS = {
     "noreply@linkedin.com", "jobs@linkedin.com", "support@linkedin.com",
+}
+BLOCKED_EMAIL_DOMAINS = {
+    "example.com", "example.org", "example.net", "test.com",
+}
+BLOCKED_EMAIL_LOCAL_PARTS = {
+    "email", "example", "name", "yourname", "noreply", "no-reply",
 }
 
 # ── Apify Settings ────────────────────────────────────────────────────────────
@@ -84,6 +96,20 @@ APIFY_MAX_RESULTS = 50    # per query (within free $5/mo budget)
 # ── Voyager API Settings ──────────────────────────────────────────────────────
 VOYAGER_MAX_RESULTS    = 50    # per query
 VOYAGER_RATE_LIMIT_SEC = 6.0  # seconds between requests (be polite)
+
+# ── Playwright Local Collector Settings ──────────────────────────────────────
+# Each role is exhausted fully before the collector moves to the next query.
+PLAYWRIGHT_TARGET_POSTS_24H     = 100
+PLAYWRIGHT_TARGET_POSTS_7D      = 150
+PLAYWRIGHT_TARGET_POSTS         = PLAYWRIGHT_TARGET_POSTS_7D
+PLAYWRIGHT_MAX_CYCLES           = 250
+PLAYWRIGHT_END_CONFIRMATIONS    = 5
+PLAYWRIGHT_GROWTH_TIMEOUT_SEC   = 4.0
+PLAYWRIGHT_QUERY_RETRIES        = 1
+# Full post text is the primary output. Enabling this opens LinkedIn's menu for
+# every URL-less candidate and is slower; leave it off unless permalinks matter.
+PLAYWRIGHT_RESOLVE_POST_URLS    = False
+PLAYWRIGHT_URL_RESOLUTION_ATTEMPTS = 3
 
 
 def setup_logging() -> logging.Logger:

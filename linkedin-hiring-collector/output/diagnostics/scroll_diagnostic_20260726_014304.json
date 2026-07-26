@@ -1,0 +1,24 @@
+{
+  "started_at": "2026-07-26T01:43:04",
+  "settings": {
+    "query": "\"Hiring\" AND \"AI Engineer\" AND \"gmail.com\"",
+    "timeframe": "past-week",
+    "target_unique_posts": 200,
+    "max_cycles": 250,
+    "end_confirmations": 8,
+    "growth_timeout_seconds": 8.0,
+    "headless": false
+  },
+  "log_path": "D:\\New folder\\linkedin-hiring-collector\\logs\\scroll_diagnostic_20260726_014304.log",
+  "status": "error",
+  "stop_reason": "Error: BrowserType.launch_persistent_context: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.\nCall log:\n  - <launching> C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=D:\\New folder\\linkedin-hiring-collector\\storage\\chrome_profile --remote-debugging-pipe about:blank\n  - <launched> pid=29572\n  - [pid=29572][out] Opening in existing browser session.\n  - [pid=29572] <gracefully close start>\n  - [pid=29572] <kill>\n  - [pid=29572] <will force kill>\n  - [pid=29572] taskkill stderr: ERROR: The process \"29572\" not found.\n  - [pid=29572] <process did exit: exitCode=0, signal=null>\n  - [pid=29572] starting temporary directories cleanup\n  - [pid=29572] finished temporary directories cleanup\n  - [pid=29572] <gracefully close end>\n",
+  "cycles": [],
+  "unique_posts": [],
+  "finished_at": "2026-07-26T01:43:09",
+  "summary": {
+    "unique_post_cards": 0,
+    "direct_post_urls": 0,
+    "cycles_completed": 0,
+    "target": 200
+  }
+}

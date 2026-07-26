@@ -1,0 +1,94 @@
+{
+  "updated_at": "2026-07-26T03:45:55",
+  "query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+  "status": "feed_exhausted",
+  "unique_posts": 4,
+  "resolved_post_urls": 1,
+  "filter_summary": {
+    "qualified_before_database_dedup": 0,
+    "rejection_reasons": {
+      "not India": 4
+    }
+  },
+  "posts": [
+    {
+      "full_post": "We're Hiring! Multiple Exciting Opportunities in Canada We're looking for experienced professionals to join exciting projects. If you have the required skills, we'd love to hear from you!Senior Machine Learning EngineerRemote (PST Hours) Skills: Python, SQL, Azure ML, Databricks, MLflow, MLOps, CI/CD, model deployment & monitoring. Production ML experience is required. Experience with GenAI/LLMs is a strong plus.Senior Data ScientistRemote (PST Hours)Skills: Python, SQL, Machine Learning, forecasting, regression, classification, feature engineering, A/B testing, analytics, Azure, Databricks, and MLflow.Test Architect – SAP S/4HANA Brownfield MigrationCalgary, Toronto & Winnipeg (Onsite)Skills: SAP S/4HANA Brownfield Migration, SIT/UAT, ERP integration testing, test strategy, defect management, and leading UAT for 100+ business users.📩 Interested? Send your updated resume to surjiththagore@gmail.comPlease feel free to like, comment, and share with your network. Referrals are highly appreciated!#Hiring #Jobs #CanadaJobs #RemoteJobs #MachineLearning #MLEngineer #DataScientist #ArtificialIntelligence #GenAI #LLM #Python #SQL #AzureML #Databricks #MLflow #MLOps #SAP #S4HANA #TestArchitect #QualityEngineering #TechJobs #HiringNow… more",
+      "author_name": "Siva Thagore",
+      "author_role": "Bridging Talent with Vision | Transforming Hiring Strategies | Candidate Experience Champion | Making Matches That Matte |  MBA – HR & Finance",
+      "author_profile_url": "https://www.linkedin.com/in/sivasthagore",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 0,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "3b4ab4319b1764fbd04d646dd6892612bd5089c1fb45a3028c0e7b1cc6e21860",
+      "component_key": "expanded6xwSRQXHr1-mAgYFB7dWdh9FyNom__hnC_zbQgt65WIFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "surjiththagore@gmail.comPlease"
+      ],
+      "first_seen_cycle": 0
+    },
+    {
+      "full_post": "🚀 Hiring: AI Engineer (Applied AI / Machine Learning) | C2C | Palo Alto, CA (5 Days Onsite)We are looking for an experienced AI Engineer to help build and deploy Machine Learning and Generative AI solutions into real-world production environments. If you're passionate about Applied AI, MLOps, LLMs, and scalable AI systems, we'd love to hear from you!📍 Location: Palo Alto, CA (5 Days Onsite – Local Candidates Only)Visa: Only H1B candidates💼 Employment Type: C2C👨‍💻 Experience Required: 12+ YearsKey Responsibilities✅ Build, fine-tune, and integrate Machine Learning and Foundation Models into production systems✅ Design and manage the complete Machine Learning Lifecycle (Data, Training, Deployment, Monitoring)✅ Develop robust Model Evaluation Frameworks to ensure quality and performance✅ Apply NLP, Large Language Models (LLMs), and Computer Vision techniques based on business needs✅ Build scalable Data Pipelines, Feature Engineering workflows, and Model Serving infrastructure✅ Optimize AI solutions for Performance, Cost, and Scalability✅ Collaborate with Product, Engineering, and Data teams to deliver AI-powered applicationsRequired Skills✔ 10+ years of experience in AI / Machine Learning Engineering✔ Strong programming skills in Python✔ Hands-on experience with PyTorch and/or TensorFlow✔ Experience deploying ML models into production✔ Expertise in Machine Learning, Deep Learning, and Generative AI✔ Experience with MLOps, Model Deployment, Monitoring, and Operationalization✔ Strong knowledge of LLMs, NLP, or Computer Vision✔ Experience building Data Pipelines and Feature Engineering workflows✔ Excellent problem-solving, communication, and collaboration skillsEducation🎓 Bachelor's or Master's Degree in Computer Science, Artificial Intelligence, Mathematics, or a related fieldIf you're an experienced AI Engineer looking for your next opportunity, or know someone who would be a great fit, feel free to reach out or share your updated resume to this mail: aiyappan@vysystems.comThanks & Rgds.Aiyappan V - Technical Recruiteraiyappan.vysystems@gmail.com#Hiring #AIEngineer #ArtificialIntelligence #MachineLearning #GenerativeAI #AppliedAI #LLM #LargeLanguageModels #NLP #ComputerVision #DeepLearning #Python #PyTorch #TensorFlow #MLOps #ModelDeployment #DataEngineering #FeatureEngineering #AIFoundationModels #AIJobs #TechJobs #PaloAlto #CaliforniaJobs #OnsiteJobs #C2CJobs #HiringNow #ImmediateHiring… more",
+      "author_name": "Aiyappan V",
+      "author_role": "Technical Recruiter at VySystems",
+      "author_profile_url": "https://www.linkedin.com/in/aiyappan-v-a2a1a9418",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 0,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "0401ea799a87c56bb78f134bbc80e6dc9134e4aaa6384edadf3660f40d4ecb6b",
+      "component_key": "expandedhD7Hrd_GM2XTmyC71NZPvDy72J3fIzmbAWqSaoMGHC8FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "Recruiteraiyappan.vysystems@gmail.com",
+        "aiyappan@vysystems.comThanks"
+      ],
+      "first_seen_cycle": 0
+    },
+    {
+      "full_post": "🚀 We're Hiring – Technology & IT Professionals📧 Apply Here:victor.moses.talent@gmail.com📍 Location: Remote (Candidates based in USA, UAE, Kuwait, Saudi Arabia, Canada, and Australia)Open Positions- Software Engineer- Full Stack Developer- Backend Developer- Frontend Developer- DevOps Engineer- Cloud Engineer- AI/Machine Learning Engineer- Data Scientist- Data Engineer- Cybersecurity Engineer- Network Engineer- QA Engineer- Product Manager- IT Support EngineerJob DescriptionJoin innovative global teams to build, maintain, and improve cutting-edge technology solutions. Collaborate remotely, solve complex technical challenges, and contribute to impactful projects.Requirements- Relevant experience in the position you're applying for.- Strong technical and problem-solving skills.- Ability to work independently in a remote environment.- Relevant certifications are an advantage.Why Apply?✔ Competitive salary packages✔ 100% Remote opportunities✔ Work with leading international companies✔ Career growth and professional development✔ Flexible work environment and global exposureApply NowSend your updated CV/Resume and preferred job title to:📧 victor.moses.talent@gmail.comOnly shortlisted candidates will be contacted.#Hiring #RemoteJobs #TechJobs #ITJobs #SoftwareEngineer #FullStackDeveloper #CloudEngineer #CyberSecurity #AIJobs #DataScience #DevOps #USAJobs #UAEJobs #SaudiArabiaJobs #KuwaitJobs #CanadaJobs #AustraliaJobs #NowHiring… more",
+      "author_name": "Israel undefined",
+      "author_role": "Confidential Recruiter | Talent Acquisition Specialist | Executive Search | Career Growth Advocate | Connecting Professionals with Global Opportunities",
+      "author_profile_url": "https://www.linkedin.com/in/israel-undefined-35a558424",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 0,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "28d7668719c7bb65eb119bdc0a743beda1916cfe5bb07e923021f47734f06ec6",
+      "component_key": "expandedtl0Y96CbUyoeVztcwnxTr3NQWg8E3IzL1XSA1uQVohAFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "victor.moses.talent@gmail.com",
+        "victor.moses.talent@gmail.comOnly"
+      ],
+      "first_seen_cycle": 1
+    },
+    {
+      "full_post": "🌍 ONLY EXECUTIVE SEARCH | 2026 PROFESSIONAL HIRINGWe are recruiting experienced professionals for Remote, Hybrid & On-site opportunities across the USA 🇺🇸 | Canada 🇨🇦 | UK 🇬🇧 | Australia 🇦🇺 | Germany 🇩🇪 | Netherlands 🇳🇱 | Ireland 🇮🇪 | Switzerland 🇨🇭 | UAE 🇦🇪 | Kuwait 🇰🇼---💼 Executive• CEO — 💰 $220K–$500K+• COO — 💰 $200K–$450K+• CFO — 💰 $220K–$450K+• CTO — 💰 $250K–$430K+• CIO — 💰 $250K–$420K+• VP of Sales — 💰 $180K–$350K OTE---💻 Technology• Software Engineer — 💰 $110K–$180K+• Senior Software Engineer — 💰 $160K–$240K+• Full Stack Developer — 💰 $120K–$200K+• Cloud Engineer — 💰 $140K–$210K+• DevOps Engineer — 💰 $140K–$200K+• Cybersecurity Engineer — 💰 $140K–$200K+• AI / Machine Learning Engineer — 💰 $160K–$260K+📈 Finance & Management• Finance Manager — 💰 $120K–$180K+• Senior Financial Analyst — 💰 $100K–$170K+• Director of Operations — 💰 $150K–$250K+• HR Director — 💰 $150K–$230K+• Product Manager — 💰 $135K–$190K+• Senior Project Manager — 💰 $120K–$185K+🎁 Comprehensive Total Rewards (Benefits vary by client and position)✅ Competitive Base Salary✅ Annual Performance Bonus✅ Performance Incentives & Merit Increases✅ Signing Bonus (Selected Roles)✅ 401(k) with Company Match (U.S. Positions)✅ Pension & Retirement Savings Plans✅ Medical, Dental & Vision Insurance✅ Life & Disability Insurance✅ Health Savings Account (HSA) / Flexible Spending Account (FSA)✅ Employee Stock Purchase Plan (ESPP) & Equity Awards (Eligible Positions)✅ Paid Vacation, Holidays & Sick Leave✅ Paid Parental & Family Leave✅ Flexible Remote & Hybrid Work Arrangements✅ Home Office Setup Allowance✅ Internet & Equipment Reimbursement✅ Professional Certification & Tuition Reimbursement✅ Relocation Assistance (Selected Positions)✅ Visa Sponsorship (Where Available)📌 Candidate EligibilityTo align with our clients' hiring requirements, priority consideration will be given to professionals who:✔ Are currently residing in or legally authorized to work in the USA, Canada, UK, Australia, Germany, Netherlands, Ireland, Switzerland, UAE, or Kuwait.✔ Meet the qualifications and experience required for the position.✔ Apply for visa sponsorship only where sponsorship is specifically offered.This recruitment campaign is currently focused on the countries listed above. Applications from locations outside these hiring markets will not be prioritized.📩 Ready for your next career move?Submit your updated Resume/CV to:christianacampolettano@gmail.com⏳ Early applications receive priority review. Due to the volume of applications, only candidates whose qualifications closely match our clients' current requirements will be contacted.#ExecutiveSearch #ExecutiveJobs #LeadershipHiring #USAJobs #AustraliaJobs #IrelandJobs #Switzerla… more",
+      "author_name": "C2C and W2 positions/ Direct clients/ Implementation Partners/All Over USA",
+      "author_role": "Christiana Campolettano • 3rd+",
+      "author_profile_url": "",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7486573402053316608",
+      "url_source": "dom",
+      "url_resolution_attempts": 0,
+      "age_days": 0,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Machine Learning Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "a3ca2b6491aa32d74776edefbcfee16ad8c3bc0a0626b1125544760ab376d08d",
+      "component_key": "expandedktx2IIiY6IGlnMeQleoaO_iRbm9dDJYm2kCvel2DDJcFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "christianacampolettano@gmail.com"
+      ],
+      "first_seen_cycle": 2
+    }
+  ],
+  "qualified_posts": []
+}

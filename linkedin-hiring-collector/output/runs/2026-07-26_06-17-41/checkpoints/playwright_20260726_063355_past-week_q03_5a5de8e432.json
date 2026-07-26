@@ -1,0 +1,678 @@
+{
+  "updated_at": "2026-07-26T06:37:32",
+  "query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+  "status": "feed_exhausted",
+  "unique_posts": 19,
+  "resolved_post_urls": 2,
+  "filter_summary": {
+    "qualified_before_database_dedup": 11,
+    "rejection_reasons": {
+      "not India": 8
+    }
+  },
+  "posts": [
+    {
+      "full_post": "Hiring for Python and Gen AI engineers.Total Experience: 4+ YearsIf you are interested, please share your resume with job code to punitvector@gmail.com#hiring #python #genAI #datascience… more",
+      "author_name": "Punit Sharma",
+      "author_role": "Technical Lead at Wipro | Python, AWS, DevOps, Serverless, SQL |  Public Speaker, Distinguished Toastmaster",
+      "author_profile_url": "https://www.linkedin.com/in/punitsharma01",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "8b5dbd7c7b12c21fd2dabcbd480e1a63db5f60495ad658917b4ac5588fc45457",
+      "component_key": "expandedvOMSSO3iGWZqat-ZSYd97TGDX7Mmh4nkWEfKwMqlbWwFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "punitvector@gmail.com"
+      ],
+      "first_seen_cycle": 0
+    },
+    {
+      "full_post": "🚨 We're Hiring | Multiple Positions 🚨We're looking for talented professionals to join exciting opportunities across IT, Sales, Manufacturing, Healthcare, Finance, and Corporate functions.Open Positions & Locations:📍 Plant Head – Gurgaon📍 Chartered Accountant (CA) – Indore📍 IoT Platform Engineer – Bangalore📍 Gen AI Engineer – Chennai📍 Snowflake Architect – Chennai📍 Tableau (Cortex) Developer – Chennai📍 Cyber Security Sales Executive – Pune / Mumbai📍 Business Development Professionals – Bangalore📍 Account Executive – Indore📍 SAP Executive (MM/SD) – Indore📍 Operational Manager (E-commerce / Flipkart Ads) – Indore📍 Dermatology Specialist – Ibri, Oman📍 Gastroenterology Specialist – Ibri, Oman📍 Jewellery/Diamond Grader – Chennai📍 Jewellery Engraver – Mumbai📍 Facility Assistance Expert – Bangalore📍 Transition Project Manager – Bangalore✨ ...and many more exciting opportunities!📩 Share your updated resume at:shwetathakur20003@gmail.comRECRUITIA - A Brand of Manju Workforce SolutionsAman RathoreSonali RaikwarSatish MudaliarShubham R.Anshika S.Please mention the Position Name in the subject line while applying.Know someone who would be a great fit? Tag them or share this post!#Hiring #MultipleOpenings #HiringNow #Jobs #CareerOpportunity #Recruitment #ITJobs #SalesJobs #HealthcareJobs #ManufacturingJobs #FinanceJobs #Recruitia… more",
+      "author_name": "Shweta Thakur",
+      "author_role": "MBA Finance | HR Recruiter | Talent Acquisition Specialist | Aspiring Finance Professional",
+      "author_profile_url": "https://www.linkedin.com/in/shwetathakur2003",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "140692852cd02744c6153e5aefb3db29789960b1bcb187f86c50c1a84a787f30",
+      "component_key": "expanded5yb-ppT9X5zopoYbluF0oU5YSjO7mT1AqMwoHg3IEJUFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "shwetathakur20003@gmail.comRECRUITIA"
+      ],
+      "first_seen_cycle": 0
+    },
+    {
+      "full_post": "#Hiring:#Job Details#Role: #Principal Gen AI Engineer#Experience: 8–14 Years#Work Mode: Hybrid#Key Responsibilities#Design, develop, and deploy enterprise-scale Generative AI applications.Build intelligent solutions using Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).Develop Agentic AI workflows for complex business use cases.Create scalable AI pipelines using LangChain and LangGraph.Integrate AI solutions with databases, APIs, and enterprise systems.Optimize prompts, model performance, and AI application reliability.Write clean, scalable, and production-quality Python code.Collaborate with cross-functional teams to deliver innovative AI-driven products.Stay updated with the latest advancements in Generative AI and recommend best practices.#Mandatory Skills#8–14 years of overall IT experience.#Strong hands-on experience in Python (Mandatory).#Hands-on experience with Large Language Models (LLMs).#Strong expertise in RAG (Retrieval-Augmented Generation).#Experience building Agentic AI applications.#Hands-on experience with LangChain and LangGraph.#Strong knowledge of SQL.#Experience in prompt engineering, embeddings, vector databases, and AI application development.#Preferred SkillsExperience with OpenAI, Azure OpenAI, Anthropic, Gemini, or similar LLM platforms.Knowledge of vector databases such as Pinecone, Chroma, Weaviate, or FAISS.Experience with FastAPI, REST APIs, Docker, and cloud platforms (AWS, Azure, or GCP).Exposure to MLOps, CI/CD, and production deployment of AI applications is an added advantage.#Apply now and be part of our AI transformation journey#namitaihrs05@gmail.com… more",
+      "author_name": "Namita Patial",
+      "author_role": "HR Recruiter || Manage End to End recruitment cycle || Bulk Hiring || Non IT || IT.",
+      "author_profile_url": "https://www.linkedin.com/in/namita-patial-18a73219b",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "71536efd9d06193da79683c9acf4747fc74cb71394ad1c0e08f3de1bdb1be0d2",
+      "component_key": "expandedfujDUWXdhwH3BupT0EmZAmwuZMeZZX-49VBjepQYBEIFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "namitaihrs05@gmail.com"
+      ],
+      "first_seen_cycle": 0
+    },
+    {
+      "full_post": "🚨 We're Hiring | Gen AI Engineer (GCP) | Multiple Locations | C2H🚨We're looking for talented Gen AI Engineers with strong Google Cloud Platform (GCP) experience to join a leading enterprise AI transformation team.📍 Locations: Hyderabad | Bangalore | Pune | Chennai👨‍💻 Experience: 5–9 Years🎯 Required Skills✅ Hands-on experience in Gen AI and Agentic AI✅ Strong knowledge of LLMs, RAG, Prompt Engineering & Vector Databases✅ Experience with LangChain, LangGraph, PyTorch, TensorFlow, or Scikit-learn✅ Strong Python programming skills✅ Experience building backend APIs and AI-powered applications✅ Strong Google Cloud Platform (GCP) experience, including:BigQueryComposer (Airflow)DataProcCloud StorageData Pipelines💼 Key Responsibilities✔ Develop production-ready Gen AI and Agentic AI solutions✔ Build intelligent workflows using LLMs and enterprise data✔ Design scalable AI applications and data pipelines on GCP✔ Integrate AI solutions with enterprise APIs and business platforms✔ Collaborate with cross-functional engineering and business teams✔ Follow best practices for AI governance, security, CI/CD, and deployment📩 If you're interested or know someone who fits this role, please share your updated resume or tag suitable professionals in the commentsnandamath097@gmail.com#Hiring #GenAI #AgenticAI #LLM #RAG #PromptEngineering #Python #GCP #GoogleCloud #BigQuery #Airflow #LangChain #LangGraph #MachineLearning #AIJobs #DataEngineering #TechHiring #HyderabadJobs #BangaloreJobs #PuneJobs #ChennaiJobs #HiringNow… more",
+      "author_name": "Nanda s",
+      "author_role": "Client Account Manager  at Quess Corp Limited",
+      "author_profile_url": "https://www.linkedin.com/in/nanda-s-42324377",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "9f4ad3f72bebe32c8562edef83de08600c3b5b3818bb06a837ad3758e40e2868",
+      "component_key": "expandedEpiQgkLTpt8yYMq9pMXhdwVxWjEKLnxjEkiVXbdARQYFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "commentsnandamath097@gmail.com"
+      ],
+      "first_seen_cycle": 1
+    },
+    {
+      "full_post": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about building next-generation AI solutions? We're looking for talented Gen AI Engineers with hands-on experience in Generative AI, Agentic AI, and Multi-Agent Systems to join an innovative team in Chennai.🔹 Key Skills Required✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ AI Agents & Multi-Agent Systems ✅ Retrieval-Augmented Generation (RAG) ✅ Python Programming ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration ✅ Microservices Architecture🔹 Preferred Candidate Profile✔ 4–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience with Generative AI technologies ✔ Experience designing and implementing AI Agent workflows ✔ Expertise in RAG-based applications and LLM integrations ✔ Excellent problem-solving and communication skills📩 Interested candidates can share their updated resume to:📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: 9164150295Or DM us for more details.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #ArtificialIntelligence #MachineLearning #ChennaiJobs #TechJobs #Techapplics… more",
+      "author_name": "Nidhishree R",
+      "author_role": "Founder @ Techapplics",
+      "author_profile_url": "https://www.linkedin.com/in/nidhishree-r-513939386",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "2bff6572622df647d45eeb4c463d204de9d212a8a4d7c9634f1ed6e818a3dc11",
+      "component_key": "expandedaG49doz44UujnHBg8F7ersvPV5bQeXHd1ZR82UrCGA8FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "info@techapplics.com",
+        "techapplics@gmail.com"
+      ],
+      "first_seen_cycle": 1
+    },
+    {
+      "full_post": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about building next-generation AI solutions? We're looking for talented Gen AI Engineers with hands-on experience in Generative AI, Agentic AI, and Multi-Agent Systems to join an innovative team in Chennai.🔹 Key Skills Required✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ AI Agents & Multi-Agent Systems ✅ Retrieval-Augmented Generation (RAG) ✅ Python Programming ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration ✅ Microservices Architecture🔹 Preferred Candidate Profile✔ 4–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience with Generative AI technologies ✔ Experience designing and implementing AI Agent workflows ✔ Expertise in RAG-based applications and LLM integrations ✔ Excellent problem-solving and communication skills📩 Interested candidates can share their updated resume to:📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: 9164150295Or DM us for more details.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #ArtificialIntelligence #MachineLearning #ChennaiJobs #TechJobs #Techapplics… more",
+      "author_name": "Techapplics",
+      "author_role": "1d •",
+      "author_profile_url": "",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 1,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "30ddfcf967672f53c5b743e3c1515c83234605e32a5cfdfd766ea9cee4b9b655",
+      "component_key": "expandedSZGRigsbNBWWv4sjN_f9CMQKI2yx72k8KAYoYhZ1SaoFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "info@techapplics.com",
+        "techapplics@gmail.com"
+      ],
+      "first_seen_cycle": 1
+    },
+    {
+      "full_post": "Hiring: Gen AI Engineer – Dallas, TX (Face-to-Face Interview)Location: Dallas, TX (Onsite)Interview: Face-to-FaceEmployment Type: W2Rate: $25–30/hour on W2Visa: USC preferred; other valid work-authorized visas will also be considered.We are looking for a Gen AI Engineer with strong expertise in System Design, Big Data, RAG Pipelines, Data Migration, and AI Engineering. Candidates should have excellent communication skills and hands-on experience with the following technologies:AI / Machine LearningGenerative AI and Large Language Models (LLMs)Agentic AI and Multi-Agent SystemsRAG Architecture and Semantic SearchPrompt EngineeringFine-Tuning and Model EvaluationCustom ML Model Development:Classification ModelsClustering ModelsRecommendation SystemsPredictive AnalyticsFeature EngineeringMLOps and Model Lifecycle ManagementFrameworks & LibrariesLangGraphAutoGenLangChainCrewAI (Preferred)MCP (Model Context Protocol)OpenAI APIsAnthropic Claude APIsHugging Face EcosystemScikit-LearnXGBoostPyTorchTensorFlow (Preferred)Data & Analytics PlatformsSnowflakeDatabricksSQLVector DatabasesFeature StoresData Warehousing ConceptsBackend & APIsPythonFlaskREST APIsFastAPI (Good to Have)Microservices ArchitectureEvent-Driven ArchitectureCloud & DevOpsMicrosoft AzureAzure Kubernetes Service (AKS)DockerKubernetesCI/CD PipelinesAzure DevOpsGitHubFront-EndGood to HaveIf you have suitable candidates, please share their resumes at venigallaavinash219@gmail.com… more",
+      "author_name": "Avinash v",
+      "author_role": "Senior IT Recruiter at  Cloudingest",
+      "author_profile_url": "https://www.linkedin.com/in/avinash-v-470402348",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "2f0db8e5758a3893bcfd2f91d3aa003d712e7ef38a7bd45f3af0cc8282f89539",
+      "component_key": "expandedLYqCT28Osrg88irK9fjAf_tx9pwhcDbtuy_wPPI9S9IFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "venigallaavinash219@gmail.com"
+      ],
+      "first_seen_cycle": 2
+    },
+    {
+      "full_post": "🚀 Hiring | Gen AI Engineer 🚀📍 Location: Chicago, IL (5 Days Onsite / Hybrid)💼 Experience: 12+ Years📌 Visa: H1B, H4 EAD, USC,🔹 Required Skills✅ Azure OpenAI✅ Large Language Models (LLMs)✅ Retrieval-Augmented Generation (RAG)✅ Python✅ LLMOps / MLOps✅ Vector Databases✅ Semantic Search✅ LangChain✅ Semantic Kernel✅ Azure Services✅ REST APIs & Backend Development⚠️ This is a fast-moving, high-priority position.📩 If you're interested and meet the requirements, please share your updated resume at the earliest.📧 Email: shravsjanagam123@gmail.com📞 Call/Text: +1 (216) 772-7061🔗 LinkedIn: https://lnkd.in/dniN52JA#Hiring #GenAI #GenerativeAI #AIEngineer #AzureOpenAI #LLM #RAG #Python #LangChain #SemanticKernel #MLOps #LLMOps #VectorDatabase #SemanticSearch #Azure #ChicagoJobs #IllinoisJobs #HybridJobs #C2CJobs #TechJobs #HiringNow #IdeateTechnologies… more",
+      "author_name": "Shravani janagam",
+      "author_role": "US IT Recruiter at Ideate Technologies",
+      "author_profile_url": "https://www.linkedin.com/in/shravani-janagam-7729923b4",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "f8fa18ac489b7d992117255d1c9f231447bde4734104d2d93501bcdbe6a9b147",
+      "component_key": "expandedbZVc8I23nJAWa2wWRw-yngY_RFlPENJPwJOWHGmjOJwFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "shravsjanagam123@gmail.com"
+      ],
+      "first_seen_cycle": 2
+    },
+    {
+      "full_post": "#NOT_FOR_BENCHSALES_RECRUITERS#Hello Recruiters & Hiring Managers,Hope you're having a great day!We currently have a strong pool of immediately available consultants for C2C/C2H/W2 opportunities across the following technologies:✅ AI/ML Engineer / Data Scientist ✅ AWS Data Engineer ✅ Data Engineer ✅ Gen AI Data Engineer ✅ Gen AI / Full Stack Data Engineer ✅ Product Owner & Business Analyst ✅ Senior Modeler / Data Engineer ✅ Senior Network Security ✅ Sr. Data Engineer ✅ UiPath / RPA Lead Developer📌 Consultants are available for immediate interviews and can relocate based on project requirements.If you're working on any active requirements matching these skill sets, I'd be happy to share the most suitable profiles right away.📩 Email: jsaiteja5166@gmail.com📩 Email: sai@psquareusa.com📞 Phone: +1 (732) 860-7794Looking forward to connecting and supporting your hiring needs!#ImmediateJoiners #C2C #USITRecruitment #HiringNow #DataEngineer #AWS #Azure #GenAI #ArtificialIntelligence #MachineLearning #DataScience #CloudEngineer #ProductOwner #BusinessAnalyst #NetworkSecurity #CyberSecurity #UiPath #RPA #OpenRequirements #Hiring #USStaffing #TechRecruitment #Recruiters #HiringManagers… more",
+      "author_name": "US IT Jobs & C2C/W2/Full-Time/IT Client/Vendor Empanelment/ Staffing Vendor Opportunities Network",
+      "author_role": "Sai Teja J. • 3rd+",
+      "author_profile_url": "",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7486032257477079040",
+      "url_source": "dom",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "4a9c96f198ebe6ce535965d101a75318320d7696631dc962a735828f0d2424cb",
+      "component_key": "expanded7SZiYSpy56QJPnG4tFNVlrt2I41XKH-JZOxJETAHT0gFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "jsaiteja5166@gmail.com",
+        "sai@psquareusa.com"
+      ],
+      "first_seen_cycle": 2
+    },
+    {
+      "full_post": "🚀 WE ARE HIRING! MULTIPLE SENIOR & TECH OPENINGS 🚀Looking for your next career move? Check out the active opportunities below:1. Actimize ActOne Engineer💼 Experience: 5+ Years💰 CTC: Up to ₹20.0 LPA📍 Locations: Bengaluru / Mumbai🛠 Key Skills: Actimize ActOne | Java | SQL | SDLC | Data Analysis | Data Architecture | System Modeling | Business Requirements | Unit Testing | Enterprise Deployment2. Core Java & Java Spark Python Developers💼 Experience: 6 - 8 Years💰 CTC: ₹15.0 – ₹17.0 LPA📍 Locations: Goregaon (Mumbai) | Bengaluru🛠 Key Skills: Core Java | SQL | PySpark | Python | Distributed Systems | Multithreading | Performance Tuning | REST APIs | Microservices | CI/CD Pipelines3. Salesforce Technical Senior Developer💼 Experience: 8+ Years💰 CTC: ₹24.0 – ₹25.0 LPA📍 Locations: Bengaluru / Mumbai🛠 Key Skills: Salesforce | Lightning Web Components (LWC) | Apex | Visualforce | Salesforce APIs (REST/SOAP) | CI/CD & DevOps | Solution Architecture | Pre-Sales & Scoping | SQL | Platform Developer II Certified4. Agentic AI & Gen AI Engineer💼 Experience: 6+ Years💰 CTC: ₹17.0 – ₹18.0 LPA📍 Locations: Bengaluru / Pune🛠 Key Skills: Agent Frameworks (LangChain, LangGraph) | Python (Async & Microservices) | ReAct Patterns | Memory & Tool-Use (MCP) | Snowflake | Databricks | Lakehouse Architecture | AIOps | CI/CD Pipelines | Guardrails Engineering5. Autonomous AI Agents & DevOps Engineer💼 Experience: 5 - 7 Years💰 CTC: Up to ₹17.0 LPA📍 Locations: Bengaluru🛠 Key Skills: Multi-Agent Systems (LangChain, LangGraph) | Observability (LangSmith, Galileo) | Tier-3 Production Support | Autonomous Infrastructure Self-Healing | Log & Trace Analysis (Loki, Tempo) | Grafana & Prometheus/Mimir | Chaos Testing Agents | RAG Evaluation | Token Cost Optimization | Hallucination Guardrails📩 How to Apply: Share your updated CV directly on bharath.zeeinfoservices@gmail.com(Note: F2F interview availability and UAN service validation are required upon candidate registration / Immediate joiners or Currently serving Notice period candidates can apply).#Hiring #HiringNow #JobAlert #JobOpportunity #Careers #Recruitment #Jobs #JobOpening #TechJobs #ITJobs #SoftwareEngineering #DeveloperJobs #Actimize #ActOne #Java #CoreJava #PySpark #Python #Salesforce #SalesforceDeveloper #LWC #Apex #Visualforce #GenAI #AgenticAI #LLMAgents #LangChain #LangGraph #AIOps #DevOps #ProductionSupport #Observability #Grafana #Prometheus #Databricks #Snowflake #BengaluruJobs #BangaloreJobs #MumbaiJobs #GoregaonJobs #PuneJobs #ITCareers #JobSearch… more",
+      "author_name": "Bharath Bharath",
+      "author_role": "Freelance Recruiter@ RecruiterV",
+      "author_profile_url": "https://www.linkedin.com/in/bharath-bharath-853873391",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "5a9d2f93d120fe77196aa9922176c3ce8982b59db8d4ac8e2f6a6b677568a8e7",
+      "component_key": "expanded--7TBCNGqpCebLHGgwVeobgpA3IuZkbquqZunRIebNUFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "bharath.zeeinfoservices@gmail.com"
+      ],
+      "first_seen_cycle": 3
+    },
+    {
+      "full_post": "🚀 We're Hiring: Gen AI Engineer 🚀We're looking for a passionate Gen AI Engineer to join our team!📍 Location: Chennai💼 Experience: 4+ Years🏢 Work Mode: Work From Office (5 Days)⏰ Shift Timing: 11:00 AM – 8:00 PM📅 Notice Period: Immediate Joiners Preferred🎯 Interview Mode: Face-to-Face (Tuesday to Friday, 2:00 PM onwards)Key Responsibilities & Skills✅ Generative AI (Gen AI)✅ Agentic AI / Autonomous AI Agents✅ AI Agents / Multi-Agent Systems✅ Retrieval-Augmented Generation (RAG)✅ Strong Python Programming✅ LangChain / LangGraph / AutoGen✅ Vector Databases✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices ArchitectureExperience4+ years of overall experienceBackground in Data Science, AI/ML, or Software DevelopmentHands-on expertise in building Gen AI solutions is essentialIf you're interested or know someone who fits this role, please share your updated resume on pinkymagneq@gmail.com akartechnohr@gmail.com📩 Feel free to connect or DM for more details. This is a F2F round, so candidates currently working in Chennai are preferred.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #MultiAgentSystems #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #VertexAI #Microservices #ChennaiJobs #ImmediateHiring #TechJobs #AIJobs… more",
+      "author_name": "Atoshi K",
+      "author_role": "--",
+      "author_profile_url": "https://www.linkedin.com/in/atoshi-k-6a506b41b",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "c61bf12615cf53f7ca2f9bf6bf6fba85659b8bac768162d38094b364427c8130",
+      "component_key": "expanded5ZSIKWpoLGigfak0zEY_NsDdwESR9XikXMtoVqtHqA4FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "akartechnohr@gmail.com",
+        "pinkymagneq@gmail.com"
+      ],
+      "first_seen_cycle": 3
+    },
+    {
+      "full_post": "🚀 Hiring: Gen AI Engineer | Chennai (WFO)📍 Location: Chennai💼 Experience: 4+ Years💰 CTC: Up to ₹20 LPA⏳ Notice Period: Immediate Joiners PreferredMandatory Skills:✅ Generative AI✅ Agentic AI✅ AI Agents / Multi-Agent Systems✅ RAG (Retrieval-Augmented Generation)✅ Python✅ LangChain / LangGraph / AutoGen✅ Vector DB✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices📩 Interested candidates, please share your updated resume at shwetathakur20003@gmail.com or DM me.#Hiring #GenAI #GenerativeAI #Python #AIJobs #RAG #LangChain #ChennaiJobs #ImmediateHiring… more",
+      "author_name": "Shweta Thakur",
+      "author_role": "MBA Finance | HR Recruiter | Talent Acquisition Specialist | Aspiring Finance Professional",
+      "author_profile_url": "https://www.linkedin.com/in/shwetathakur2003",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 2,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "33f09ef8b97700a47a8271b0d8258eb10e91525feb2bf8cc189fdb1d9349af37",
+      "component_key": "expandedwc-R6zZusqCniSJjF_NsMpIDFIFkpmIV-ohA40sNnt8FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "shwetathakur20003@gmail.com"
+      ],
+      "first_seen_cycle": 3
+    },
+    {
+      "full_post": "🚨 HOTLIST – Available Bench Consultants 🚨Available Technologies:🟢 Java Full Stack Developer🟢 QA Automation / Manual Tester🟢 Data Engineer🟢 Network Engineer🟢 .NET Developer🟢 Gen AI Engineer🟢 Embedded C++ Developer📍 Available: Remote | Hybrid | Onsite📩 Looking for C2C opportunities. If you have any open requirements, I'd be happy to share matching resumes immediately.📧 trisha.b@genxitsolutions.ai📧 salesconnectwork@gmail.com#BenchSales #Hotlist #C2C #Java #DotNet #DataEngineer #GenAI #EmbeddedCPlusPlus #Hiring… more",
+      "author_name": "US IT Jobs & C2C/W2/Full-Time/IT Client/Vendor Empanelment/ Staffing Vendor Opportunities Network",
+      "author_role": "trisha B • 3rd+",
+      "author_profile_url": "",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:activity:7485781019221217280",
+      "url_source": "dom",
+      "url_resolution_attempts": 0,
+      "age_days": 3,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "c2ded3cb91c1ae256576a930cbe5049cc8b9d2d0335bd5753cf565ac0440e3e3",
+      "component_key": "expandedJGwoGllLrBQHQtpknxmb2GeLAo52dK6FJRs9Wqq8t90FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "salesconnectwork@gmail.com",
+        "trisha.b@genxitsolutions.ai"
+      ],
+      "first_seen_cycle": 4
+    },
+    {
+      "full_post": "🚀 We're Hiring | Gen AI Engineer with Python📌 Position DetailsRole: Gen AI Engineer with PythonEmployment Type: Full-Time (Unionsys Payroll)Experience: 4–8 Years (Minimum 3+ years in Generative AI)CTC: Up to ₹17 LPALocations: Pune | Chennai | Bengaluru | HyderabadWork Mode: HybridInterview Process: 3 Rounds (2 Virtual + 1 Online Assessment)Work Timings: 11:00 AM – 8:00 PM IST📩 Interested CandidatesPlease share your updated resume with the following details:Total Experience:Current CTC:Expected CTC:Notice Period:Pan Card:Current Location:📧 Email: contact.cornerstonesolutions@gmail.com🔄 Please Like, Comment & Share to help this opportunity reach the right candidates.#Hiring #Deloitte #GenAI #Python #LangChain #LangGraph #RAG #AgenticAI #MultiAgent #ArtificialIntelligence #MachineLearning #MLflow #MCP #PySpark #BengaluruJobs #HyderabadJobs #PuneJobs #ChennaiJobs #TechHiring #AIJobs #ImmediateHiring… more",
+      "author_name": "Cornerstone solutions",
+      "author_role": "Empowering Businesses with Exceptional Talent.",
+      "author_profile_url": "https://www.linkedin.com/in/cornerstone-solutions-74788b34b",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 3,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "7e4ff45fac65abfb99744912cbb1380216e6f8676e9c50cf5034a318f96b8965",
+      "component_key": "expanded3EWDvlhsuNH8huSevExETcREe7rFBjV_cRqG09bTVXQFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "contact.cornerstonesolutions@gmail.com"
+      ],
+      "first_seen_cycle": 4
+    },
+    {
+      "full_post": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai 🏢 Work Mode: Work From Office (5 Days) 💼 Experience: 5–7 Years 🕒 Work Shift: 11:00 AM – 8:00 PM 🤝 Interview Mode: Face-to-Face (F2F) ⏳ Notice Period: Immediate Joiners Preferred🔹 Mandatory Skills✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ Retrieval-Augmented Generation (RAG) ✅ Python ✅ Multi-Agent Systems ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration & Microservices Architecture📌 Preferred Background✔ 5–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience in designing and deploying Generative AI applications ✔ Experience building AI-powered solutions using LLM frameworks and Vector Databases ✔ Strong problem-solving and communication skills📩 Interested? Apply Now!📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: +91 9164150295💼 Know someone who fits this role? Tag them in the comments or share this opportunity with your network!#Hiring #GenAI #GenerativeAI #AgenticAI #AutonomousAI #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #AIJobs #DataScience #MachineLearning #ChennaiJobs #ImmediateHiring #TechJobs #HiringNow #Techapplics… more",
+      "author_name": "Nidhishree R",
+      "author_role": "Founder @ Techapplics",
+      "author_profile_url": "https://www.linkedin.com/in/nidhishree-r-513939386",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 3,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "5312723d466ebe9bf663e3aa432b24250ba2912becf507a2af6da6e6f1aaa137",
+      "component_key": "expandedwDbjLgY3HsJEEJLp1WCm-LR6o8IvILPT_2p5ur3JxE4FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "info@techapplics.com",
+        "techapplics@gmail.com"
+      ],
+      "first_seen_cycle": 4
+    },
+    {
+      "full_post": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai🏢 Work Mode: Work From Office (5 Days)💼 Experience: 5–7 Years🕒 Work Shift: 11:00 AM – 8:00 PM🤝 Interview Mode: Face-to-Face (F2F)⏳ Notice Period: Immediate Joiners Preferred🔹 Mandatory Skills✅ Generative AI (Gen AI)✅ Agentic AI / Autonomous AI Agents✅ Retrieval-Augmented Generation (RAG)✅ Python✅ Multi-Agent Systems✅ LangChain / LangGraph / AutoGen✅ Vector Databases✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices Architecture📌 Preferred Background✔ 5–7 years of experience in Data Science, AI/ML, or Software Development✔ Strong hands-on experience in designing and deploying Generative AI applications✔ Experience building AI-powered solutions using LLM frameworks and Vector Databases✔ Strong problem-solving and communication skills📩 Interested? Apply Now!📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: +91 9164150295💼 Know someone who fits this role? Tag them in the comments or share this opportunity with your network!#Hiring #GenAI #GenerativeAI #AgenticAI #AutonomousAI #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #AIJobs #DataScience #MachineLearning #ChennaiJobs #ImmediateHiring #TechJobs #HiringNow #Techapplics… more",
+      "author_name": "Techapplics",
+      "author_role": "3d •",
+      "author_profile_url": "",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 3,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "6d90312a5534c6ccbfcaeb9d63696e6fc5b2028c2a10045b376411262bed2eb2",
+      "component_key": "expandedki9kzTXQXNtd8-hqFexWL0Nt5aUmaZ0-ijh20GF1yxcFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "info@techapplics.com",
+        "techapplics@gmail.com"
+      ],
+      "first_seen_cycle": 5
+    },
+    {
+      "full_post": "🚀 Hiring Alert | Multiple IT Openings 🚀We are hiring experienced professionals for the following positions:1️⃣ Gen AI | Agentic AI Engineer📍 Location: Virginia, Maryland & Washington, DC💼 Experience: 10+ Years🛂 Visa: H1B / H4-EAD🎯 Interview Mode: 2nd Round – In-PersonRequired Skills:✅ Generative AI & Agentic AI✅ Large Language Models (LLMs)✅ AI Agents & Autonomous Workflows✅ Prompt Engineering✅ RAG (Retrieval-Augmented Generation)✅ Python & AI Frameworks✅ Azure OpenAI / OpenAI / AWS Bedrock (Preferred)📩 If you're interested or know someone who would be a great fit, please share your updated resume at Komalpanjwani2011@gmail.com or tag relevant professionals in the comments. Referrals are always appreciated!#Hiring #GenAI #AgenticAI #ArtificialIntelligence #LLM #RemoteJobs #VirginiaJobs #MarylandJobs #WashingtonDCJobs #H1B #H4EAD #USHiring #TechJobs #HiringNow… more",
+      "author_name": "Komal Panjwani",
+      "author_role": "HR Executive",
+      "author_profile_url": "https://www.linkedin.com/in/komal-panjwani-1058b5117",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 4,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "9f4401603babfd275df20209307b9037ed02c7ad2bd293b8bdf5b6f91422cf38",
+      "component_key": "expandedzc0Pc6m4dhkplsfZnjhP3VZwdxX7HO55Fm-wwz-rOywFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "Komalpanjwani2011@gmail.com"
+      ],
+      "first_seen_cycle": 5
+    },
+    {
+      "full_post": "🚀 We're Hiring: Senior Gen AI Engineer🏢 Company: Zenskar📍 Location: Bengaluru💼 Experience: 4–7 Years🎯 Domain: Generative AI | LLM | RAG | Agentic AI | Backend Engineering💻 Work Mode: On-siteAbout the RoleWe are looking for a Senior Gen AI Engineer to own and build the AI layer of Zenskar's product. This is a hands-on engineering role focused on building production-grade AI systems, not just prototypes or prompt-based solutions.The ideal candidate will have strong backend engineering skills combined with practical experience building and deploying LLM applications, RAG pipelines, agentic workflows, and AI-powered products.Key ResponsibilitiesBuild and own AI-powered Customer Success Copilot solutions, including real-time assistants, speech-to-text, transcription, and LLM-powered recommendations.Develop LLM-powered document understanding systems to extract reliable structured information from unstructured enterprise documents.Design and implement end-to-end AI pipelines covering RAG, tool usage, chaining, and structured outputs.Build and optimize agentic AI workflows using frameworks such as LangGraph, CrewAI, or custom orchestration.Design evaluation frameworks to measure AI quality and identify regressions.Drive model selection and integration decisions while balancing performance, latency, and cost.Build reliable AI systems with strong observability, fallback mechanisms, and graceful degradation.Ensure AI features are production-ready, scalable, and maintainable.Requirements4–7 years of total software development experience.At least 2+ years of hands-on experience working with AI/LLM-based features in production.Strong backend engineering skills using Python, with FastAPI or Django preferred.Experience building production-grade LLM applications using OpenAI, Gemini, or similar models.Strong understanding of RAG, including chunking, embeddings, and retrieval pipelines.Experience designing end-to-end AI pipelines involving chaining, tools, structured outputs, and failure handling.Hands-on experience with Agentic AI and multi-step workflows.Strong coding, system design, API, backend service, and integration skills.Proven experience shipping AI features into production—not only POCs or research projects.Understanding of AI system reliability, including latency, cost optimization, fallbacks, observability, and evaluation.⭐ Good to HaveExperience with LoRA / QLoRA fine-tuning.Exposure to open-source model deployment using vLLM, Ollama, or similar tools.Basic frontend development experience with React or similar technologies.Experience working in product startups or high-growth technology companies.Strong academic background from IITs, BITS, NITs, IIITs, or leading global universities.#Hiring #GenAI #GenerativeAI #AIEngineer #SeniorAIEngineer #LLM #RAG #AgenticAI #Python #OpenAI #Gemini #LangGraph #CrewAI #MachineLearning #BengaluruJobs #TechJobs #WeAreHiringemail singhabhishek05@gmail.com … more",
+      "author_name": "Abhishek Singh",
+      "author_role": "Executive Search! USA Switzerland India! Hiring Specialist! BIG 4 companies in Switzerland! Director at 5AConsulting",
+      "author_profile_url": "https://www.linkedin.com/in/abhishek-singh-7a415816",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 4,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "bf1f6907186343b730d3cbb5f2898af2eebf12d05314b0dd13f6bc3c3391a012",
+      "component_key": "expandedG5h3_jP638uM0rZwVxned9jfB3l-rhnvpprfSVycduMFeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "singhabhishek05@gmail.com"
+      ],
+      "first_seen_cycle": 5
+    },
+    {
+      "full_post": "🚀 Hiring | Gen AI Engineer 🚀📍 Location: Chicago, IL (5 Days Onsite / Hybrid)💼 Experience: 12+ Years📌 Visa: H1B, H4 EAD, USC,🔹 Required Skills✅ Azure OpenAI✅ Large Language Models (LLMs)✅ Retrieval-Augmented Generation (RAG)✅ Python✅ LLMOps / MLOps✅ Vector Databases✅ Semantic Search✅ LangChain✅ Semantic Kernel✅ Azure Services✅ REST APIs & Backend Development⚠️ This is a fast-moving, high-priority position.📩 If you're interested and meet the requirements, please share your updated resume at the earliest.📧 Email: shravsjanagam123@gmail.com📧 Official Email: shravani.j@ideatetechnologies.com📞 Call/Text: +1 (216) 772-7061🔗 LinkedIn: https://lnkd.in/dniN52JA#Hiring #GenAI #GenerativeAI #AIEngineer #AzureOpenAI #LLM #RAG #Python #LangChain #SemanticKernel #MLOps #LLMOps #VectorDatabase #SemanticSearch #Azure #ChicagoJobs #IllinoisJobs #HybridJobs #C2CJobs #TechJobs #HiringNow #IdeateTechnologies… more",
+      "author_name": "Shravani janagam",
+      "author_role": "US IT Recruiter at Ideate Technologies",
+      "author_profile_url": "https://www.linkedin.com/in/shravani-janagam-7729923b4",
+      "post_url": "",
+      "url_source": "unresolved",
+      "url_resolution_attempts": 0,
+      "age_days": 5,
+      "posted_date": "recent",
+      "source": "playwright_local",
+      "search_query": "\"Hiring\" AND \"Gen AI Engineer\" AND \"gmail.com\"",
+      "content_fingerprint": "9d3417029eebd0483cb461cd55ca9b33071578caaf49fe202d5d3a67db6eecb1",
+      "component_key": "expandedTSwMfJyZvlnFhYOdufyn20Rcn08mRwCVEpZ_qORN0v4FeedType_FLAGSHIP_SEARCH",
+      "email_candidates": [
+        "shravani.j@ideatetechnologies.com",
+        "shravsjanagam123@gmail.com"
+      ],
+      "first_seen_cycle": 6
+    }
+  ],
+  "qualified_posts": [
+    {
+      "id": 2,
+      "recruiter_email": "shwetathakur20003@gmail.comrecruitia",
+      "all_emails": [
+        "shwetathakur20003@gmail.comrecruitia"
+      ],
+      "recruiter_name": "Shweta Thakur",
+      "recruiter_role": "MBA Finance | HR Recruiter | Talent Acquisition Specialist | Aspiring Finance Professional",
+      "job_role": "AI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:140692852cd02744c6153e5aefb3db29789960b1bcb187f86c50c1a84a787f30",
+      "content_fingerprint": "140692852cd02744c6153e5aefb3db29789960b1bcb187f86c50c1a84a787f30",
+      "full_post": "🚨 We're Hiring | Multiple Positions 🚨We're looking for talented professionals to join exciting opportunities across IT, Sales, Manufacturing, Healthcare, Finance, and Corporate functions.Open Positions & Locations:📍 Plant Head – Gurgaon📍 Chartered Accountant (CA) – Indore📍 IoT Platform Engineer – Bangalore📍 Gen AI Engineer – Chennai📍 Snowflake Architect – Chennai📍 Tableau (Cortex) Developer – Chennai📍 Cyber Security Sales Executive – Pune / Mumbai📍 Business Development Professionals – Bangalore📍 Account Executive – Indore📍 SAP Executive (MM/SD) – Indore📍 Operational Manager (E-commerce / Flipkart Ads) – Indore📍 Dermatology Specialist – Ibri, Oman📍 Gastroenterology Specialist – Ibri, Oman📍 Jewellery/Diamond Grader – Chennai📍 Jewellery Engraver – Mumbai📍 Facility Assistance Expert – Bangalore📍 Transition Project Manager – Bangalore✨ ...and many more exciting opportunities!📩 Share your updated resume at:shwetathakur20003@gmail.comRECRUITIA - A Brand of Manju Workforce SolutionsAman RathoreSonali RaikwarSatish MudaliarShubham R.Anshika S.Please mention the Position Name in the subject line while applying.Know someone who would be a great fit? Tag them or share this post!#Hiring #MultipleOpenings #HiringNow #Jobs #CareerOpportunity #Recruitment #ITJobs #SalesJobs #HealthcareJobs #ManufacturingJobs #FinanceJobs #Recruitia… more",
+      "post_snippet": "🚨 We're Hiring | Multiple Positions 🚨We're looking for talented professionals to join exciting opportunities across IT, Sales, Manufacturing, Healthcare, Finance, and Corporate functions.Open Positions & Locations:📍 Plant Head – Gurgaon📍 Chartered Accountant (CA) – Indore📍 IoT Platform Engineer – Ba...",
+      "is_india": true,
+      "post_age_days": 1,
+      "posted_date": "recent",
+      "is_corporate_email": true,
+      "trust_score": 100,
+      "review_needed": false,
+      "scam_flags": [],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 4,
+      "recruiter_email": "commentsnandamath097@gmail.com",
+      "all_emails": [
+        "commentsnandamath097@gmail.com"
+      ],
+      "recruiter_name": "Nanda s",
+      "recruiter_role": "Client Account Manager  at Quess Corp Limited",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:9f4ad3f72bebe32c8562edef83de08600c3b5b3818bb06a837ad3758e40e2868",
+      "content_fingerprint": "9f4ad3f72bebe32c8562edef83de08600c3b5b3818bb06a837ad3758e40e2868",
+      "full_post": "🚨 We're Hiring | Gen AI Engineer (GCP) | Multiple Locations | C2H🚨We're looking for talented Gen AI Engineers with strong Google Cloud Platform (GCP) experience to join a leading enterprise AI transformation team.📍 Locations: Hyderabad | Bangalore | Pune | Chennai👨‍💻 Experience: 5–9 Years🎯 Required Skills✅ Hands-on experience in Gen AI and Agentic AI✅ Strong knowledge of LLMs, RAG, Prompt Engineering & Vector Databases✅ Experience with LangChain, LangGraph, PyTorch, TensorFlow, or Scikit-learn✅ Strong Python programming skills✅ Experience building backend APIs and AI-powered applications✅ Strong Google Cloud Platform (GCP) experience, including:BigQueryComposer (Airflow)DataProcCloud StorageData Pipelines💼 Key Responsibilities✔ Develop production-ready Gen AI and Agentic AI solutions✔ Build intelligent workflows using LLMs and enterprise data✔ Design scalable AI applications and data pipelines on GCP✔ Integrate AI solutions with enterprise APIs and business platforms✔ Collaborate with cross-functional engineering and business teams✔ Follow best practices for AI governance, security, CI/CD, and deployment📩 If you're interested or know someone who fits this role, please share your updated resume or tag suitable professionals in the commentsnandamath097@gmail.com#Hiring #GenAI #AgenticAI #LLM #RAG #PromptEngineering #Python #GCP #GoogleCloud #BigQuery #Airflow #LangChain #LangGraph #MachineLearning #AIJobs #DataEngineering #TechHiring #HyderabadJobs #BangaloreJobs #PuneJobs #ChennaiJobs #HiringNow… more",
+      "post_snippet": "🚨 We're Hiring | Gen AI Engineer (GCP) | Multiple Locations | C2H🚨We're looking for talented Gen AI Engineers with strong Google Cloud Platform (GCP) experience to join a leading enterprise AI transformation team.📍 Locations: Hyderabad | Bangalore | Pune | Chennai👨‍💻 Experience: 5–9 Years🎯 Required ...",
+      "is_india": true,
+      "post_age_days": 1,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 80,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 5,
+      "recruiter_email": "techapplics@gmail.com",
+      "all_emails": [
+        "techapplics@gmail.com",
+        "info@techapplics.com"
+      ],
+      "recruiter_name": "Nidhishree R",
+      "recruiter_role": "Founder @ Techapplics",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:2bff6572622df647d45eeb4c463d204de9d212a8a4d7c9634f1ed6e818a3dc11",
+      "content_fingerprint": "2bff6572622df647d45eeb4c463d204de9d212a8a4d7c9634f1ed6e818a3dc11",
+      "full_post": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about building next-generation AI solutions? We're looking for talented Gen AI Engineers with hands-on experience in Generative AI, Agentic AI, and Multi-Agent Systems to join an innovative team in Chennai.🔹 Key Skills Required✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ AI Agents & Multi-Agent Systems ✅ Retrieval-Augmented Generation (RAG) ✅ Python Programming ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration ✅ Microservices Architecture🔹 Preferred Candidate Profile✔ 4–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience with Generative AI technologies ✔ Experience designing and implementing AI Agent workflows ✔ Expertise in RAG-based applications and LLM integrations ✔ Excellent problem-solving and communication skills📩 Interested candidates can share their updated resume to:📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: 9164150295Or DM us for more details.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #ArtificialIntelligence #MachineLearning #ChennaiJobs #TechJobs #Techapplics… more",
+      "post_snippet": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about buil...",
+      "is_india": true,
+      "post_age_days": 1,
+      "posted_date": "recent",
+      "is_corporate_email": true,
+      "trust_score": 100,
+      "review_needed": false,
+      "scam_flags": [],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 6,
+      "recruiter_email": "techapplics@gmail.com",
+      "all_emails": [
+        "techapplics@gmail.com",
+        "info@techapplics.com"
+      ],
+      "recruiter_name": "Techapplics",
+      "recruiter_role": "1d •",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:30ddfcf967672f53c5b743e3c1515c83234605e32a5cfdfd766ea9cee4b9b655",
+      "content_fingerprint": "30ddfcf967672f53c5b743e3c1515c83234605e32a5cfdfd766ea9cee4b9b655",
+      "full_post": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about building next-generation AI solutions? We're looking for talented Gen AI Engineers with hands-on experience in Generative AI, Agentic AI, and Multi-Agent Systems to join an innovative team in Chennai.🔹 Key Skills Required✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ AI Agents & Multi-Agent Systems ✅ Retrieval-Augmented Generation (RAG) ✅ Python Programming ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration ✅ Microservices Architecture🔹 Preferred Candidate Profile✔ 4–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience with Generative AI technologies ✔ Experience designing and implementing AI Agent workflows ✔ Expertise in RAG-based applications and LLM integrations ✔ Excellent problem-solving and communication skills📩 Interested candidates can share their updated resume to:📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: 9164150295Or DM us for more details.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #ArtificialIntelligence #MachineLearning #ChennaiJobs #TechJobs #Techapplics… more",
+      "post_snippet": "🚀 We're Hiring | Gen AI Engineer 🤖📍 Location: Chennai 💼 Experience: 4–7 Years 🏢 Work Mode: Work From Office (5 Days) 📅 Interview Mode: Face-to-Face (Tuesday to Friday) 🕑 Interview Time: 2:00 PM ⏰ Work Shift: 11:00 AM – 8:00 PM ⚡ Preferred Notice Period: Immediate JoinersAre you passionate about buil...",
+      "is_india": true,
+      "post_age_days": 1,
+      "posted_date": "recent",
+      "is_corporate_email": true,
+      "trust_score": 100,
+      "review_needed": false,
+      "scam_flags": [],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 10,
+      "recruiter_email": "bharath.zeeinfoservices@gmail.com",
+      "all_emails": [
+        "bharath.zeeinfoservices@gmail.com"
+      ],
+      "recruiter_name": "Bharath Bharath",
+      "recruiter_role": "Freelance Recruiter@ RecruiterV",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:5a9d2f93d120fe77196aa9922176c3ce8982b59db8d4ac8e2f6a6b677568a8e7",
+      "content_fingerprint": "5a9d2f93d120fe77196aa9922176c3ce8982b59db8d4ac8e2f6a6b677568a8e7",
+      "full_post": "🚀 WE ARE HIRING! MULTIPLE SENIOR & TECH OPENINGS 🚀Looking for your next career move? Check out the active opportunities below:1. Actimize ActOne Engineer💼 Experience: 5+ Years💰 CTC: Up to ₹20.0 LPA📍 Locations: Bengaluru / Mumbai🛠 Key Skills: Actimize ActOne | Java | SQL | SDLC | Data Analysis | Data Architecture | System Modeling | Business Requirements | Unit Testing | Enterprise Deployment2. Core Java & Java Spark Python Developers💼 Experience: 6 - 8 Years💰 CTC: ₹15.0 – ₹17.0 LPA📍 Locations: Goregaon (Mumbai) | Bengaluru🛠 Key Skills: Core Java | SQL | PySpark | Python | Distributed Systems | Multithreading | Performance Tuning | REST APIs | Microservices | CI/CD Pipelines3. Salesforce Technical Senior Developer💼 Experience: 8+ Years💰 CTC: ₹24.0 – ₹25.0 LPA📍 Locations: Bengaluru / Mumbai🛠 Key Skills: Salesforce | Lightning Web Components (LWC) | Apex | Visualforce | Salesforce APIs (REST/SOAP) | CI/CD & DevOps | Solution Architecture | Pre-Sales & Scoping | SQL | Platform Developer II Certified4. Agentic AI & Gen AI Engineer💼 Experience: 6+ Years💰 CTC: ₹17.0 – ₹18.0 LPA📍 Locations: Bengaluru / Pune🛠 Key Skills: Agent Frameworks (LangChain, LangGraph) | Python (Async & Microservices) | ReAct Patterns | Memory & Tool-Use (MCP) | Snowflake | Databricks | Lakehouse Architecture | AIOps | CI/CD Pipelines | Guardrails Engineering5. Autonomous AI Agents & DevOps Engineer💼 Experience: 5 - 7 Years💰 CTC: Up to ₹17.0 LPA📍 Locations: Bengaluru🛠 Key Skills: Multi-Agent Systems (LangChain, LangGraph) | Observability (LangSmith, Galileo) | Tier-3 Production Support | Autonomous Infrastructure Self-Healing | Log & Trace Analysis (Loki, Tempo) | Grafana & Prometheus/Mimir | Chaos Testing Agents | RAG Evaluation | Token Cost Optimization | Hallucination Guardrails📩 How to Apply: Share your updated CV directly on bharath.zeeinfoservices@gmail.com(Note: F2F interview availability and UAN service validation are required upon candidate registration / Immediate joiners or Currently serving Notice period candidates can apply).#Hiring #HiringNow #JobAlert #JobOpportunity #Careers #Recruitment #Jobs #JobOpening #TechJobs #ITJobs #SoftwareEngineering #DeveloperJobs #Actimize #ActOne #Java #CoreJava #PySpark #Python #Salesforce #SalesforceDeveloper #LWC #Apex #Visualforce #GenAI #AgenticAI #LLMAgents #LangChain #LangGraph #AIOps #DevOps #ProductionSupport #Observability #Grafana #Prometheus #Databricks #Snowflake #BengaluruJobs #BangaloreJobs #MumbaiJobs #GoregaonJobs #PuneJobs #ITCareers #JobSearch… more",
+      "post_snippet": "🚀 WE ARE HIRING! MULTIPLE SENIOR & TECH OPENINGS 🚀Looking for your next career move? Check out the active opportunities below:1. Actimize ActOne Engineer💼 Experience: 5+ Years💰 CTC: Up to ₹20.0 LPA📍 Locations: Bengaluru / Mumbai🛠 Key Skills: Actimize ActOne | Java | SQL | SDLC | Data Analysis | Data...",
+      "is_india": true,
+      "post_age_days": 2,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 75,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 11,
+      "recruiter_email": "pinkymagneq@gmail.com",
+      "all_emails": [
+        "pinkymagneq@gmail.com",
+        "akartechnohr@gmail.com"
+      ],
+      "recruiter_name": "Atoshi K",
+      "recruiter_role": "--",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:c61bf12615cf53f7ca2f9bf6bf6fba85659b8bac768162d38094b364427c8130",
+      "content_fingerprint": "c61bf12615cf53f7ca2f9bf6bf6fba85659b8bac768162d38094b364427c8130",
+      "full_post": "🚀 We're Hiring: Gen AI Engineer 🚀We're looking for a passionate Gen AI Engineer to join our team!📍 Location: Chennai💼 Experience: 4+ Years🏢 Work Mode: Work From Office (5 Days)⏰ Shift Timing: 11:00 AM – 8:00 PM📅 Notice Period: Immediate Joiners Preferred🎯 Interview Mode: Face-to-Face (Tuesday to Friday, 2:00 PM onwards)Key Responsibilities & Skills✅ Generative AI (Gen AI)✅ Agentic AI / Autonomous AI Agents✅ AI Agents / Multi-Agent Systems✅ Retrieval-Augmented Generation (RAG)✅ Strong Python Programming✅ LangChain / LangGraph / AutoGen✅ Vector Databases✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices ArchitectureExperience4+ years of overall experienceBackground in Data Science, AI/ML, or Software DevelopmentHands-on expertise in building Gen AI solutions is essentialIf you're interested or know someone who fits this role, please share your updated resume on pinkymagneq@gmail.com akartechnohr@gmail.com📩 Feel free to connect or DM for more details. This is a F2F round, so candidates currently working in Chennai are preferred.#Hiring #GenAI #GenerativeAI #AgenticAI #AIAgents #MultiAgentSystems #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #VertexAI #Microservices #ChennaiJobs #ImmediateHiring #TechJobs #AIJobs… more",
+      "post_snippet": "🚀 We're Hiring: Gen AI Engineer 🚀We're looking for a passionate Gen AI Engineer to join our team!📍 Location: Chennai💼 Experience: 4+ Years🏢 Work Mode: Work From Office (5 Days)⏰ Shift Timing: 11:00 AM – 8:00 PM📅 Notice Period: Immediate Joiners Preferred🎯 Interview Mode: Face-to-Face (Tuesday to Fri...",
+      "is_india": true,
+      "post_age_days": 2,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 75,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 12,
+      "recruiter_email": "shwetathakur20003@gmail.com",
+      "all_emails": [
+        "shwetathakur20003@gmail.com"
+      ],
+      "recruiter_name": "Shweta Thakur",
+      "recruiter_role": "MBA Finance | HR Recruiter | Talent Acquisition Specialist | Aspiring Finance Professional",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:33f09ef8b97700a47a8271b0d8258eb10e91525feb2bf8cc189fdb1d9349af37",
+      "content_fingerprint": "33f09ef8b97700a47a8271b0d8258eb10e91525feb2bf8cc189fdb1d9349af37",
+      "full_post": "🚀 Hiring: Gen AI Engineer | Chennai (WFO)📍 Location: Chennai💼 Experience: 4+ Years💰 CTC: Up to ₹20 LPA⏳ Notice Period: Immediate Joiners PreferredMandatory Skills:✅ Generative AI✅ Agentic AI✅ AI Agents / Multi-Agent Systems✅ RAG (Retrieval-Augmented Generation)✅ Python✅ LangChain / LangGraph / AutoGen✅ Vector DB✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices📩 Interested candidates, please share your updated resume at shwetathakur20003@gmail.com or DM me.#Hiring #GenAI #GenerativeAI #Python #AIJobs #RAG #LangChain #ChennaiJobs #ImmediateHiring… more",
+      "post_snippet": "🚀 Hiring: Gen AI Engineer | Chennai (WFO)📍 Location: Chennai💼 Experience: 4+ Years💰 CTC: Up to ₹20 LPA⏳ Notice Period: Immediate Joiners PreferredMandatory Skills:✅ Generative AI✅ Agentic AI✅ AI Agents / Multi-Agent Systems✅ RAG (Retrieval-Augmented Generation)✅ Python✅ LangChain / LangGraph / AutoG...",
+      "is_india": true,
+      "post_age_days": 2,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 75,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 14,
+      "recruiter_email": "contact.cornerstonesolutions@gmail.com",
+      "all_emails": [
+        "contact.cornerstonesolutions@gmail.com"
+      ],
+      "recruiter_name": "Cornerstone solutions",
+      "recruiter_role": "Empowering Businesses with Exceptional Talent.",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:7e4ff45fac65abfb99744912cbb1380216e6f8676e9c50cf5034a318f96b8965",
+      "content_fingerprint": "7e4ff45fac65abfb99744912cbb1380216e6f8676e9c50cf5034a318f96b8965",
+      "full_post": "🚀 We're Hiring | Gen AI Engineer with Python📌 Position DetailsRole: Gen AI Engineer with PythonEmployment Type: Full-Time (Unionsys Payroll)Experience: 4–8 Years (Minimum 3+ years in Generative AI)CTC: Up to ₹17 LPALocations: Pune | Chennai | Bengaluru | HyderabadWork Mode: HybridInterview Process: 3 Rounds (2 Virtual + 1 Online Assessment)Work Timings: 11:00 AM – 8:00 PM IST📩 Interested CandidatesPlease share your updated resume with the following details:Total Experience:Current CTC:Expected CTC:Notice Period:Pan Card:Current Location:📧 Email: contact.cornerstonesolutions@gmail.com🔄 Please Like, Comment & Share to help this opportunity reach the right candidates.#Hiring #Deloitte #GenAI #Python #LangChain #LangGraph #RAG #AgenticAI #MultiAgent #ArtificialIntelligence #MachineLearning #MLflow #MCP #PySpark #BengaluruJobs #HyderabadJobs #PuneJobs #ChennaiJobs #TechHiring #AIJobs #ImmediateHiring… more",
+      "post_snippet": "🚀 We're Hiring | Gen AI Engineer with Python📌 Position DetailsRole: Gen AI Engineer with PythonEmployment Type: Full-Time (Unionsys Payroll)Experience: 4–8 Years (Minimum 3+ years in Generative AI)CTC: Up to ₹17 LPALocations: Pune | Chennai | Bengaluru | HyderabadWork Mode: HybridInterview Process: ...",
+      "is_india": true,
+      "post_age_days": 3,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 75,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 15,
+      "recruiter_email": "techapplics@gmail.com",
+      "all_emails": [
+        "techapplics@gmail.com",
+        "info@techapplics.com"
+      ],
+      "recruiter_name": "Nidhishree R",
+      "recruiter_role": "Founder @ Techapplics",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:5312723d466ebe9bf663e3aa432b24250ba2912becf507a2af6da6e6f1aaa137",
+      "content_fingerprint": "5312723d466ebe9bf663e3aa432b24250ba2912becf507a2af6da6e6f1aaa137",
+      "full_post": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai 🏢 Work Mode: Work From Office (5 Days) 💼 Experience: 5–7 Years 🕒 Work Shift: 11:00 AM – 8:00 PM 🤝 Interview Mode: Face-to-Face (F2F) ⏳ Notice Period: Immediate Joiners Preferred🔹 Mandatory Skills✅ Generative AI (Gen AI) ✅ Agentic AI / Autonomous AI Agents ✅ Retrieval-Augmented Generation (RAG) ✅ Python ✅ Multi-Agent Systems ✅ LangChain / LangGraph / AutoGen ✅ Vector Databases ✅ Azure OpenAI / AWS Bedrock / Google Vertex AI ✅ API Integration & Microservices Architecture📌 Preferred Background✔ 5–7 years of experience in Data Science, AI/ML, or Software Development ✔ Strong hands-on experience in designing and deploying Generative AI applications ✔ Experience building AI-powered solutions using LLM frameworks and Vector Databases ✔ Strong problem-solving and communication skills📩 Interested? Apply Now!📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: +91 9164150295💼 Know someone who fits this role? Tag them in the comments or share this opportunity with your network!#Hiring #GenAI #GenerativeAI #AgenticAI #AutonomousAI #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #AIJobs #DataScience #MachineLearning #ChennaiJobs #ImmediateHiring #TechJobs #HiringNow #Techapplics… more",
+      "post_snippet": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai 🏢 Work Mode: Work From Office (5 Days) 💼 Experience: 5–7 Years...",
+      "is_india": true,
+      "post_age_days": 3,
+      "posted_date": "recent",
+      "is_corporate_email": true,
+      "trust_score": 95,
+      "review_needed": false,
+      "scam_flags": [],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 16,
+      "recruiter_email": "techapplics@gmail.com",
+      "all_emails": [
+        "techapplics@gmail.com",
+        "info@techapplics.com"
+      ],
+      "recruiter_name": "Techapplics",
+      "recruiter_role": "3d •",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:6d90312a5534c6ccbfcaeb9d63696e6fc5b2028c2a10045b376411262bed2eb2",
+      "content_fingerprint": "6d90312a5534c6ccbfcaeb9d63696e6fc5b2028c2a10045b376411262bed2eb2",
+      "full_post": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai🏢 Work Mode: Work From Office (5 Days)💼 Experience: 5–7 Years🕒 Work Shift: 11:00 AM – 8:00 PM🤝 Interview Mode: Face-to-Face (F2F)⏳ Notice Period: Immediate Joiners Preferred🔹 Mandatory Skills✅ Generative AI (Gen AI)✅ Agentic AI / Autonomous AI Agents✅ Retrieval-Augmented Generation (RAG)✅ Python✅ Multi-Agent Systems✅ LangChain / LangGraph / AutoGen✅ Vector Databases✅ Azure OpenAI / AWS Bedrock / Google Vertex AI✅ API Integration & Microservices Architecture📌 Preferred Background✔ 5–7 years of experience in Data Science, AI/ML, or Software Development✔ Strong hands-on experience in designing and deploying Generative AI applications✔ Experience building AI-powered solutions using LLM frameworks and Vector Databases✔ Strong problem-solving and communication skills📩 Interested? Apply Now!📧 techapplics@gmail.com📧 info@techapplics.com📞 Nidhi: +91 9164150295💼 Know someone who fits this role? Tag them in the comments or share this opportunity with your network!#Hiring #GenAI #GenerativeAI #AgenticAI #AutonomousAI #RAG #Python #LangChain #LangGraph #AutoGen #VectorDB #AzureOpenAI #AWSBedrock #GoogleVertexAI #Microservices #AIJobs #DataScience #MachineLearning #ChennaiJobs #ImmediateHiring #TechJobs #HiringNow #Techapplics… more",
+      "post_snippet": "🚀 WE ARE HIRING | GEN AI ENGINEER | CHENNAI | IMMEDIATE JOINERS 🚀Are you passionate about Generative AI and building next-generation AI solutions? We're hiring a talented Gen AI Engineer for one of our leading clients.📍 Location: Chennai🏢 Work Mode: Work From Office (5 Days)💼 Experience: 5–7 Years🕒 ...",
+      "is_india": true,
+      "post_age_days": 3,
+      "posted_date": "recent",
+      "is_corporate_email": true,
+      "trust_score": 95,
+      "review_needed": false,
+      "scam_flags": [],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    },
+    {
+      "id": 18,
+      "recruiter_email": "singhabhishek05@gmail.com",
+      "all_emails": [
+        "singhabhishek05@gmail.com"
+      ],
+      "recruiter_name": "Abhishek Singh",
+      "recruiter_role": "Executive Search! USA Switzerland India! Hiring Specialist! BIG 4 companies in Switzerland! Director at 5AConsulting",
+      "job_role": "GenAI Engineer",
+      "post_url": "",
+      "post_key": "linkedin-content:bf1f6907186343b730d3cbb5f2898af2eebf12d05314b0dd13f6bc3c3391a012",
+      "content_fingerprint": "bf1f6907186343b730d3cbb5f2898af2eebf12d05314b0dd13f6bc3c3391a012",
+      "full_post": "🚀 We're Hiring: Senior Gen AI Engineer🏢 Company: Zenskar📍 Location: Bengaluru💼 Experience: 4–7 Years🎯 Domain: Generative AI | LLM | RAG | Agentic AI | Backend Engineering💻 Work Mode: On-siteAbout the RoleWe are looking for a Senior Gen AI Engineer to own and build the AI layer of Zenskar's product. This is a hands-on engineering role focused on building production-grade AI systems, not just prototypes or prompt-based solutions.The ideal candidate will have strong backend engineering skills combined with practical experience building and deploying LLM applications, RAG pipelines, agentic workflows, and AI-powered products.Key ResponsibilitiesBuild and own AI-powered Customer Success Copilot solutions, including real-time assistants, speech-to-text, transcription, and LLM-powered recommendations.Develop LLM-powered document understanding systems to extract reliable structured information from unstructured enterprise documents.Design and implement end-to-end AI pipelines covering RAG, tool usage, chaining, and structured outputs.Build and optimize agentic AI workflows using frameworks such as LangGraph, CrewAI, or custom orchestration.Design evaluation frameworks to measure AI quality and identify regressions.Drive model selection and integration decisions while balancing performance, latency, and cost.Build reliable AI systems with strong observability, fallback mechanisms, and graceful degradation.Ensure AI features are production-ready, scalable, and maintainable.Requirements4–7 years of total software development experience.At least 2+ years of hands-on experience working with AI/LLM-based features in production.Strong backend engineering skills using Python, with FastAPI or Django preferred.Experience building production-grade LLM applications using OpenAI, Gemini, or similar models.Strong understanding of RAG, including chunking, embeddings, and retrieval pipelines.Experience designing end-to-end AI pipelines involving chaining, tools, structured outputs, and failure handling.Hands-on experience with Agentic AI and multi-step workflows.Strong coding, system design, API, backend service, and integration skills.Proven experience shipping AI features into production—not only POCs or research projects.Understanding of AI system reliability, including latency, cost optimization, fallbacks, observability, and evaluation.⭐ Good to HaveExperience with LoRA / QLoRA fine-tuning.Exposure to open-source model deployment using vLLM, Ollama, or similar tools.Basic frontend development experience with React or similar technologies.Experience working in product startups or high-growth technology companies.Strong academic background from IITs, BITS, NITs, IIITs, or leading global universities.#Hiring #GenAI #GenerativeAI #AIEngineer #SeniorAIEngineer #LLM #RAG #AgenticAI #Python #OpenAI #Gemini #LangGraph #CrewAI #MachineLearning #BengaluruJobs #TechJobs #WeAreHiringemail singhabhishek05@gmail.com … more",
+      "post_snippet": "🚀 We're Hiring: Senior Gen AI Engineer🏢 Company: Zenskar📍 Location: Bengaluru💼 Experience: 4–7 Years🎯 Domain: Generative AI | LLM | RAG | Agentic AI | Backend Engineering💻 Work Mode: On-siteAbout the RoleWe are looking for a Senior Gen AI Engineer to own and build the AI layer of Zenskar's product. ...",
+      "is_india": true,
+      "post_age_days": 4,
+      "posted_date": "recent",
+      "is_corporate_email": false,
+      "trust_score": 75,
+      "review_needed": true,
+      "scam_flags": [
+        "personal_email_only"
+      ],
+      "source": "playwright_local",
+      "collected_at": "2026-07-26 06:37:32",
+      "in_cooldown": false
+    }
+  ]
+}
