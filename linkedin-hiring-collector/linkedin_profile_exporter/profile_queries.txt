@@ -1,0 +1,9 @@
+# One LinkedIn People search per line.
+# Lines beginning with # are ignored.
+# Edit these searches to control which people are collected.
+
+# Examples:
+# AI Engineer India
+# Data Scientist Bengaluru
+# Recruiter technology India
+AI Engineer India

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkedIn Profile Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Profile Exporter</h1>
+    <p id="message">Ready</p>
+    <dl>
+      <div><dt>Status</dt><dd id="status">Idle</dd></div>
+      <div><dt>Discovered</dt><dd id="discovered">0</dd></div>
+      <div><dt>Processed</dt><dd id="scraped">0</dd></div>
+      <div><dt>Queued</dt><dd id="queued">0</dd></div>
+      <div><dt>Failed</dt><dd id="failed">0</dd></div>
+    </dl>
+    <p id="current" class="muted"></p>
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="pause">Pause</button>
+      <button id="resume">Resume</button>
+      <button id="stop" class="danger">Stop</button>
+    </div>
+    <p class="hint">Open a LinkedIn People search before clicking Start.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

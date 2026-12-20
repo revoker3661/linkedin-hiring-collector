@@ -11,6 +11,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# LinkedIn profile exporter runtime artifacts
+linkedin_profile_exporter/node_modules/
+linkedin_profile_exporter/output/
+
 # Database files
 storage/*.db
 storage/*.sqlite
